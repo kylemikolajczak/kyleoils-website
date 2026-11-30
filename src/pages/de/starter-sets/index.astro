@@ -12,7 +12,7 @@ const starterSets = [
   {
     anchorId: 'family-essentials-kit',
     title: 'Family Essentials Kit',
-    lead: 'Der einfachste Einstieg in die Welt der ätherischen Öle.',
+    lead: 'Für dich, wenn du ätherische Öle erst einmal in Ruhe kennenlernen möchtest.',
     imageSrc: '/assets/images/products/starter-family-essentials.png',
     imageAlt: 'Family Essentials Kit mit einer Auswahl ätherischer Öle',
     imageWidth: 962,
@@ -51,7 +51,7 @@ const starterSets = [
   {
     anchorId: 'home-essentials-kit',
     title: 'Home Essentials Kit',
-    lead: 'Der umfangreichere Einstieg für Zuhause und regelmäßige Nutzung.',
+    lead: 'Für dich, wenn du ätherische Öle regelmäßig zu Hause nutzen möchtest, auch mit einem Diffuser.',
     imageSrc: '/assets/images/products/starter-home-essentials.png',
     imageAlt: 'Home Essentials Kit mit Diffuser und ätherischen Ölen',
     imageWidth: 672,
@@ -91,7 +91,7 @@ const starterSets = [
   {
     anchorId: 'wellness-made-simple',
     title: 'Wellness Made Simple',
-    lead: 'Ein strukturierter Einstieg in tägliche Wellness- und Nahrungsergänzungsroutinen.',
+    lead: 'Für dich, wenn du dir eine übersichtliche tägliche Wellness-Routine mit Nahrungsergänzung wünschst.',
     imageSrc: '/assets/images/products/starter-wellness-made-simple.png',
     imageAlt: 'Wellness Made Simple mit Produkten für tägliche Wellness-Routinen',
     imageWidth: 654,
@@ -132,7 +132,7 @@ const starterSets = [
   {
     anchorId: 'metapwr-system',
     title: 'MetaPWR System',
-    lead: 'Ein systemorientierter Einstieg für aktive Menschen und langfristige Gewohnheiten.',
+    lead: 'Für dich, wenn Bewegung und bewusste Gewohnheiten zu deinem Leben gehören und du ein abgestimmtes Wellness-System kennenlernen möchtest.',
     imageSrc: '/assets/images/products/starter-metapwr.png',
     imageAlt: 'MetaPWR System mit Nahrungsergänzung und ätherischer Ölmischung',
     imageWidth: 3120,
@@ -179,10 +179,10 @@ const decisionGuides = [
 ];
 
 const decisionOptions = [
-  { title: 'Kompakter Öl-Einstieg', copy: 'Family Essentials Kit für einen überschaubaren Beginn mit ätherischen Ölen.', href: '#family-essentials-kit' },
-  { title: 'Zuhause & Diffuser', copy: 'Home Essentials Kit für eine breitere Ausstattung mit Diffuser.', href: '#home-essentials-kit' },
-  { title: 'Tägliche Wellness-Routine', copy: 'Wellness Made Simple für einen systematischen Produkt-Einstieg.', href: '#wellness-made-simple' },
-  { title: 'Systemorientierter Start', copy: 'MetaPWR System für Menschen, die gezielt ein abgestimmtes System betrachten möchten.', href: '#metapwr-system' },
+  { title: 'Kompakter Öl-Einstieg', copy: 'Ich möchte mit einer überschaubaren Auswahl anfangen.', href: '#family-essentials-kit' },
+  { title: 'Zuhause & Diffuser', copy: 'Ich möchte ätherische Öle regelmäßig zu Hause und im Diffuser nutzen.', href: '#home-essentials-kit' },
+  { title: 'Tägliche Wellness-Routine', copy: 'Ich möchte eine klare tägliche Wellness- und Nahrungsergänzungsroutine.', href: '#wellness-made-simple' },
+  { title: 'Systemorientierter Start', copy: 'Ich lebe gern aktiv und möchte ein abgestimmtes System kennenlernen.', href: '#metapwr-system' },
 ];
 ---
 
@@ -192,7 +192,7 @@ const decisionOptions = [
       <div class="hero__content">
         <p class="eyebrow">DEIN START MIT DOTERRA</p>
         <h1>Dein Einstieg. Deine Routine. Dein Set.</h1>
-        <div class="hero__copy"><p>Vier offizielle Starter-Optionen, verständlich verglichen. Finde das Paket, das zu dir und deinen Alltagsroutinen passt – und nutze die Vorteile eines passenden doTERRA-Kundenkontos.</p></div>
+        <div class="hero__copy"><p>Du möchtest lieber ein paar Produkte regelmäßig nutzen, als ein großes Set ungenutzt im Schrank stehen zu haben? Vergleiche vier offizielle doTERRA Starter-Sets nach deinem Alltag, deinen Interessen und deinen Möglichkeiten.</p></div>
         <p class="starter-hero__deal"><strong>25 %</strong><span>unter dem regulären Verkaufspreis mit geeigneter Kundenmitgliedschaft. Kein zusätzlicher Rabatt auf einen bereits ausgewiesenen Setpreis.</span></p>
         <div class="starter-hero__buttons"><a class="starter-button starter-button--primary" href="#starter-options">Set entdecken</a><a class="starter-button starter-button--secondary" href="/de/kontakt/">Beratung anfragen</a></div>
       </div>
@@ -214,7 +214,7 @@ const decisionOptions = [
   </section>
   <section class="section starter-decision">
     <div class="container starter-main-container">
-      <header class="starter-section-heading" data-reveal><p class="eyebrow">FINDE DEINEN EINSTIEG</p><h2>Welcher Start passt zu dir?</h2><p>Vier Wege, ein guter Anfang. Wähle die Richtung, die für deinen Alltag Sinn ergibt.</p></header>
+      <header class="starter-section-heading" data-reveal><p class="eyebrow">FINDE DEINEN EINSTIEG</p><h2>Welcher Start passt zu dir?</h2><p>Welche dieser vier Aussagen klingt am ehesten nach dir? Entdecke die dazu passende Option.</p></header>
       <div class="starter-decision__grid" data-consultation-cards>
       {decisionOptions.map((option,index)=><a class="starter-decision__card" href={option.href} data-consultation-card>
         <span class="starter-card-index">{String(index+1).padStart(2,"0")}</span><h3>{option.title}</h3><p>{option.copy}</p><span class="starter-card-more">Set entdecken ↗</span>
