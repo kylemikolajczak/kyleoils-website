@@ -354,3 +354,6 @@ body:has(.botanical-hero:not([data-enhanced="true"])) .botanical-followup {
 @media (min-width:801px) {
   .botanical-hero:not([data-enhanced="true"]) .botanical-hero__static {height:clamp(340px,60svh,590px);}
 }
+
+/* Idle reveal mask: avoid compositing the filtered full-screen peek when empty. */
+.botanical-hero[data-pointer-smoke="false"] .botanical-hero__scene--peek { visibility:hidden; }

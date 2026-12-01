@@ -19,11 +19,10 @@
   }
   function updateClickable(hit) {
     const clickable = Boolean(hit instanceof Element && hit.closest(targets));
+    if(clickable===lastClickable)return;
     root.classList.toggle('ko-cursor-clickable', clickable);
     if (clickable && !lastClickable && !reduced.matches) {
-      root.classList.remove('ko-cursor-pulse');
-      // Starting the pulse on entry, not on every pointermove.
-      void cursor.offsetWidth;
+      // The class is removed on exit; no forced layout is needed on entry.
       root.classList.add('ko-cursor-pulse');
     } else if (!clickable) {
       root.classList.remove('ko-cursor-pulse');
@@ -32,13 +31,14 @@
   }
   function move(e) {
     if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
-    if (!enable()) return;
+    if (!fine.matches) return;
+    if(!root.classList.contains('ko-cursor-enabled') && !enable())return;
+    const wasActive=active;
     active = true;
     lastX = e.clientX;
     lastY = e.clientY;
-    cursor.style.left = lastX + 'px';
-    cursor.style.top = lastY + 'px';
-    root.classList.add('ko-cursor-visible');
+    cursor.style.transform = 'translate3d('+ (lastX-17) +'px,'+(lastY-17)+'px,0)';
+    if(!wasActive)root.classList.add('ko-cursor-visible');
     updateClickable(e.target);
   }
   document.addEventListener('pointermove', move, { passive: true });

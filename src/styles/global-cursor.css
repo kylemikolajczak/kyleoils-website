@@ -10,6 +10,7 @@
   opacity: 0;
   contain: layout style;
   transform: translate3d(-50%, -50%, 0);
+  will-change: transform, opacity;
   transition: opacity .16s ease;
   color: #e8efe4;
   isolation: isolate;

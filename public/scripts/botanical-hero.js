@@ -22,7 +22,8 @@
 
   const desktop = matchMedia('(min-width: 801px) and (pointer:fine)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const disableMotion = () => reduced.matches || new URLSearchParams(location.search).has('reduced-motion');
+  const localReduced = new URLSearchParams(location.search).has('reduced-motion');
+  const disableMotion = () => reduced.matches || localReduced;
   const clamp = (v,a=0,b=1) => Math.max(a,Math.min(b,v));
   const ease = t => {t=clamp(t);return t*t*(3-2*t);};
   const between = (v,a,b) => clamp((v-a)/(b-a));
@@ -49,7 +50,8 @@
     if(!desktop.matches || disableMotion()){syncScroll();return;}
     const r=stage.getBoundingClientRect();
     state.width=Math.round(r.width);state.height=Math.round(r.height);
-    const dpr=Math.min(devicePixelRatio||1,1.5);
+    // Atmospheric mist is deliberately soft: a smaller backing buffer suffices.
+    const dpr=Math.min(devicePixelRatio||1,0.8);
     for(const layer of canvasLayers){
       if(!layer.ctx)continue;
       layer.canvas.width=Math.round(state.width*dpr);
@@ -96,10 +98,10 @@
       const baseY = .71 + rand(e+63, seedLayer+35)*.25;
       const period = 14500 + rand(e+76,seedLayer+27)*9000;
       const sourcePhase = rand(e+51,seedLayer+25);
-      for (let j=0;j<8;j++) {
+      for (let j=0;j<6;j++) {
         wisps.push({
           x: baseX, y: baseY, period,
-          phase: sourcePhase+j*.057+rand(j+81,e+seedLayer)*.022,
+          phase: sourcePhase+j*.076+rand(j+81,e+seedLayer)*.022,
           stream: e,
           spread: (rand(j+16,e+seedLayer*8)-.5)*46,
           drift: (rand(j+32,e+seedLayer*9)-.5)*23,
@@ -113,11 +115,15 @@
     return wisps;
   }
   function drawAromaMist(now) {
-    if(now-state.lastFlowFrame < 1000/26 || disableMotion()) return;
+    if(now-state.lastFlowFrame < 1000/18 || disableMotion()) return;
     state.lastFlowFrame=now;
     const time = now * .001;
     for(const {ctx,wisps,i} of canvasLayers) {
       if(!ctx)continue;
+      // Do not repaint layers fully covered by the surface or a closed reveal mask.
+      if(i===0 && state.progress<=cfg.surfaceStart)continue;
+      if(i===1 && state.progress>=cfg.surfaceEnd)continue;
+      if(i===2 && (state.priority || hero.dataset.pointerSmoke!=='true'))continue;
       ctx.clearRect(0,0,state.width,state.height);
       ctx.save();
       // The first layer should suggest scent in the air, not foreground fog.
@@ -163,8 +169,9 @@
   smoke.image.setAttribute('height', String(state.height || 850));
   bodies.appendChild(smoke.image);
   function initSmoke() {
-    smoke.width = Math.max(64, Math.round(state.width / 4.3));
-    smoke.height = Math.max(48, Math.round(state.height / 4.3));
+    const scale=Math.min(1/5.2,300/state.width,200/state.height);
+    smoke.width = Math.max(64, Math.round(state.width * scale));
+    smoke.height = Math.max(48, Math.round(state.height * scale));
     smoke.values = new Float32Array(smoke.width * smoke.height);
     smoke.next = new Float32Array(smoke.values.length);
     smoke.surface.width = smoke.width;
@@ -172,8 +179,14 @@
     smoke.pixels = smoke.ctx.createImageData(smoke.width, smoke.height);
     smoke.image.setAttribute('width', String(state.width));
     smoke.image.setAttribute('height', String(state.height));
-    smoke.deposits.length = 0;
-    smoke.lastTick = 0;
+    clearSmoke();
+  }
+  function clearSmoke(){
+    smoke.values?.fill(0); smoke.next?.fill(0);
+    smoke.deposits.length=0; smoke.activePixels=0; smoke.lastTick=0;
+    state.lastPoint=null;
+    if(hero.dataset.pointerSmoke!=='false')hero.dataset.pointerSmoke='false';
+    smoke.image.removeAttribute('href');
   }
   function addSmoke(x, y, now) {
     const prev = state.lastPoint;
@@ -218,8 +231,8 @@
     }
   }
   function paint(now){
-    if(disableMotion() || now-state.lastWipeFrame<1000/26 || !smoke.values)return;
-    const dt=smoke.lastTick?Math.min(65,now-smoke.lastTick):38;
+    if(disableMotion() || !smoke.values || (!smoke.activePixels && !smoke.deposits.length) || now-state.lastWipeFrame<1000/20)return;
+    const dt=smoke.lastTick?Math.min(80,now-smoke.lastTick):50;
     smoke.lastTick=now; state.lastWipeFrame=now;
     const W=smoke.width,H=smoke.height,F=smoke.values,N=smoke.next;
     const fade=Math.exp(-dt/380);
@@ -246,13 +259,12 @@
         const diff=(F[k-1]+F[k+1]+F[k-W]+F[k+W])*.25;
         const value=Math.max(0,(adv*.89+diff*.11)*fade-.0015);
         N[k]=value;
-        if(value>.008)live++;
+
       }
     }
     smoke.values=N; smoke.next=F;
     const dep=smoke.deposits.splice(0);
     for(const d of dep)putDye(d.x,d.y,d.variation);
-    smoke.activePixels=live;
     const data=smoke.pixels.data;
     const values=smoke.values;
     for(let i=0;i<values.length;i++){
@@ -262,7 +274,11 @@
       const j=i*4;
       data[j]=255;data[j+1]=255;data[j+2]=255;
       data[j+3]=Math.round(255*alpha);
+      if(data[j+3])live++;
     }
+    smoke.activePixels=live;
+    if(!live){clearSmoke();return;}
+    if(hero.dataset.pointerSmoke!=='true')hero.dataset.pointerSmoke='true';
     smoke.ctx.putImageData(smoke.pixels,0,0);
     // Keep the same SVG image element: no DOM node churn.
     smoke.image.setAttribute('href',smoke.surface.toDataURL('image/png'));
@@ -303,6 +319,7 @@
       hero.dataset.surfaceReveal=String(surface>.003);
       hero.style.pointerEvents=roll>.012?'none':'';
       if(state.priority){
+        if(smoke.activePixels || smoke.deposits.length)clearSmoke();
         state.lastPoint=null;state.activeStroke=null;state.lastHeading=null;
       }
     } else {
