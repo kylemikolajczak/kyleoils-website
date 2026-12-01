@@ -310,7 +310,7 @@ body:has(.botanical-hero) .botanical-followup {
   display:none;
   position:relative;
   overflow:hidden;
-  height:clamp(280px, 52svh, 510px);
+  height:clamp(300px, 55svh, 530px);
   background:linear-gradient(155deg,#3b5142 0%,#263d32 62%,#23382d 100%);
 }
 .botanical-hero__static picture {
@@ -324,8 +324,11 @@ body:has(.botanical-hero) .botanical-followup {
   left:50%;
   bottom:0;
   width:min(145%,760px);
-  height:auto;
+  /* Fit the entire portrait vertically, even on short or wide phones. */
+  height:calc(100% - 20px);
   max-width:none;
+  object-fit:contain;
+  object-position:center bottom;
   transform:translateX(-50%);
 }
 .botanical-hero:not([data-enhanced="true"]) {
