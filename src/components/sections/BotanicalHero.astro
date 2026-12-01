@@ -28,7 +28,15 @@ const content = de ? {
 };
 const base = '/assets/images/kyle/';
 ---
-<section class="botanical-hero hero" data-botanical-hero data-stage="surface" aria-label={content.a11y} data-locale={lang}>
+<section class="botanical-hero hero" data-botanical-hero data-stage="surface" aria-label={de ? "Porträt von Kyle" : "Portrait of Kyle"} data-desktop-label={content.a11y} data-locale={lang}>
+  <div class="botanical-hero__static" data-static-portrait>
+    <picture>
+      <source media="(min-width: 801px) and (pointer: fine) and (prefers-reduced-motion: no-preference)" srcset={base + "hero-kyle-transparent-v2.png"} />
+      <source type="image/webp" srcset={base + "hero-kyle-mobile-720.webp 720w, " + base + "hero-kyle-mobile-1080.webp 1080w"} sizes="(max-width: 520px) 145vw, 760px" />
+      <img src={base + "hero-kyle-transparent-v2.png"} width="1448" height="1086" alt="Kyle Daniel Mikolajczak" fetchpriority="high" decoding="async" />
+    </picture>
+  </div>
+  <template data-desktop-hero>
   <div class="botanical-hero__stage">
 
     <svg class="botanical-hero__wipe-defs" aria-hidden="true" focusable="false">
@@ -90,6 +98,43 @@ const base = '/assets/images/kyle/';
     <button type="button" class="botanical-hero__mobile-toggle" data-hero-toggle aria-pressed="false" aria-label={content.reveal} data-reveal-label={content.reveal} data-back-label={content.back}><span class="botanical-hero__toggle-gem" aria-hidden="true"></span><span data-hero-toggle-label>{content.reveal}</span></button>
 
   </div>
+  </template>
 </section>
-<script is:inline src="/scripts/essence-vapor.js" defer></script>
-<script is:inline src="/scripts/botanical-hero.js" defer></script>
+<script is:inline>
+  (() => {
+    const hero = document.querySelector("[data-botanical-hero]");
+    const template = hero?.querySelector("[data-desktop-hero]");
+    if (!hero || !template) return;
+    const desktop = matchMedia("(min-width: 801px) and (pointer: fine)");
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    let mounted = false;
+    let failed = false;
+    const eligible = () => desktop.matches && !reduced.matches && !new URLSearchParams(location.search).has("reduced-motion");
+    const load = src => new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = src;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+    const ready = () => document.readyState === "loading" ? new Promise(resolve => document.addEventListener("DOMContentLoaded", resolve, {once:true})) : Promise.resolve();
+    const update = () => {
+      const active = eligible() && !failed;
+      hero.dataset.enhanced = String(active);
+      if (!active) {
+        hero.setAttribute("aria-label", hero.dataset.locale === "de" ? "Porträt von Kyle" : "Portrait of Kyle");
+        return;
+      }
+      hero.setAttribute("aria-label", hero.dataset.desktopLabel);
+      if (mounted) return;
+      mounted = true;
+      hero.append(template.content.cloneNode(true));
+      Promise.all([load("/scripts/essence-vapor.js"), ready()])
+        .then(() => load("/scripts/botanical-hero.js"))
+        .catch(() => {failed = true; update();});
+    };
+    desktop.addEventListener?.("change", update);
+    reduced.addEventListener?.("change", update);
+    update();
+  })();
+</script>

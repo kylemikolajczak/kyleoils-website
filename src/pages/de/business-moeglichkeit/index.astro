@@ -2,6 +2,7 @@
 import ComplianceNote from '../../../components/compliance/ComplianceNote.astro';
 import CTASection from '../../../components/cta/CTASection.astro';
 import HeroSplit from '../../../components/sections/HeroSplit.astro';
+import LinkButton from '../../../components/global/LinkButton.astro';
 import PageLayout from '../../../layouts/PageLayout.astro';
 import '../../../styles/business-opportunity-refined.css';
 
@@ -14,19 +15,19 @@ const responsiblePractice = [
 ];
 
 const couldFit = [
-  'Du nutzt doTERRA Produkte gern und teilst deine Erfahrungen.',
-  'Du hast Freude daran, Menschen ehrlich zu begleiten.',
-  'Du bist neugierig, lernbereit und stellst gern Fragen.',
-  'Du möchtest langfristig und verantwortungsvoll etwas aufbauen.',
-  'Du möchtest Kunden und Produkte verstehen, bevor du ein Team aufbaust.',
+  'Du bist die Person, die Freunden Dinge empfiehlt, weil sie sie selbst gern nutzt.',
+  'Du möchtest neben deinem Beruf ein eigenes Projekt entwickeln, das du Schritt für Schritt aufbauen kannst.',
+  'Du arbeitest bereits mit Menschen, etwa im Wellnessbereich, und möchtest dein Angebot sinnvoll ergänzen.',
+  'Du lernst gerne Neues und hast Freude daran, Wissen verständlich weiterzugeben.',
+  'Du möchtest langfristig Kundenbeziehungen aufbauen und später vielleicht ein eigenes Team begleiten.',
 ];
 
 const customerFirstSteps = [
-  { title: '1. doTERRA kennenlernen', paragraphs: [] },
-  { title: '2. Produkte und Starter-Sets verstehen', paragraphs: [] },
-  { title: '3. Eigene Routinen finden', paragraphs: [] },
-  { title: '4. Erfahrung sammeln und Fragen klären', paragraphs: [] },
-  { title: '5. Erst dann eine mögliche Business-Rolle betrachten', paragraphs: [] },
+  { title: '1. Kennenlernen', paragraphs: ['Wir sprechen über deine Motivation und klären, was du dir von einem eigenen Geschäft erhoffst.'] },
+  { title: '2. Produkte erleben', paragraphs: ['Lerne doTERRA, die Produkte und sichere Anwendungen aus eigener Erfahrung kennen.'] },
+  { title: '3. Modell verstehen', paragraphs: ['Prüfe Aufgaben, Vertrag, Kosten, Vergütung und die geltenden Regeln, bevor du entscheidest.'] },
+  { title: '4. Bewusst entscheiden', paragraphs: ['Wenn es passt, besprechen wir die Registrierung und einen realistischen ersten Plan.'] },
+  { title: '5. Kunden begleiten', paragraphs: ['Baue deinen Kundenkreis schrittweise auf. Ein Team ist eine mögliche spätere Entwicklung, kein erster Pflichtschritt.'] },
 ];
 
 const conversationQuestions = [
@@ -39,11 +40,45 @@ const conversationQuestions = [
 ---
 
 <PageLayout lang="de" title="doTERRA Business-Möglichkeit | Kyle Oils" description="Eine ehrliche Orientierung zur doTERRA Business-Möglichkeit: Produkte zuerst verstehen, Menschen verantwortungsvoll begleiten und Erwartungen realistisch einordnen.">
-  <HeroSplit title="Die doTERRA Business-Möglichkeit" primaryHref="/de/kontakt/" primaryLabel="Business-Möglichkeit besprechen" secondaryHref="/de/beratung/" secondaryLabel="Erst Beratung anfragen" imageSrc="/assets/images/business/business-kyle-hero.jpg" imageAlt="Kyle in einer ruhigen Arbeitsumgebung" imageWidth={1023} imageHeight={1537} imagePosition="66% center">
-    <p class="core-message">Aus echter Begeisterung etwas Eigenes entwickeln.</p>
-    <p>Du bist jemand, der gute Erfahrungen ohnehin mit Freunden teilt? Du erklärst gern, statt Menschen etwas aufzudrängen? Wenn dich ätherische Öle wirklich begeistern, könnte die doTERRA Business-Möglichkeit interessant für dich sein.</p>
-    <p>Ich zeige dir, wie der Einstieg funktioniert, welche Verantwortung dazugehört und worauf es bei einem langfristigen Aufbau ankommt.</p>
+  <HeroSplit title="Mach aus echter Begeisterung etwas Eigenes." primaryHref="/de/kontakt/" primaryLabel="Lass uns darüber sprechen" secondaryHref="#business-model" secondaryLabel="So funktioniert es" imageSrc="/assets/images/business/business-kyle-hero.jpg" imageAlt="Kyle in einer ruhigen Arbeitsumgebung" imageWidth={1023} imageHeight={1537} imagePosition="66% center">
+    <p class="core-message">Für Menschen, die ohnehin gerne teilen, was sie wirklich überzeugt.</p>
+    <p>Deine Freunde fragen dich oft nach Empfehlungen, weil du Dinge erst selbst ausprobierst? Vielleicht möchtest du dir neben deinem Beruf etwas Eigenes aufbauen oder deine Arbeit im Wellnessbereich sinnvoll ergänzen.</p>
+    <p>Mit doTERRA kannst du als selbstständiger Wellness Advocate ein eigenes Geschäft rund um ätherische Öle, Wissen und persönliche Kundenbegleitung entwickeln. Ich zeige dir, wie dieser Weg aussehen kann.</p>
   </HeroSplit>
+
+
+  <section class="section business-fit" aria-labelledby="business-fit-title">
+    <div class="container business-wrap">
+      <header class="business-heading" data-reveal>
+        <p class="eyebrow">ERKENNST DU DICH WIEDER?</p>
+        <h2 id="business-fit-title">Vielleicht ist das genau dein Weg.</h2>
+        <p>Es gibt nicht den einen richtigen Lebenslauf. Entscheidend ist, ob dich diese Art zu arbeiten anspricht.</p>
+      </header>
+      <div class="business-fit__grid" data-consultation-cards>
+        {couldFit.map((item,index)=><article class="business-fit-card" data-consultation-card>
+          <span class="business-num" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
+          <p>{item}</p>
+        </article>)}
+      </div>
+      <p class="business-fit__note">Du musst dich nicht in jedem Punkt wiederfinden. Wichtig sind echtes Produktinteresse und die Bereitschaft, eigenverantwortlich zu arbeiten.</p>
+    </div>
+  </section>
+
+  <section class="section business-model" id="business-model" aria-labelledby="business-model-title">
+    <div class="container business-wrap">
+      <header class="business-heading">
+        <p class="eyebrow">DAS GESCHÄFTSMODELL</p>
+        <h2 id="business-model-title">Was baust du eigentlich auf?</h2>
+        <p>doTERRA arbeitet im Direktvertrieb mit einem Network-Marketing-Vergütungsmodell. Du bist als Wellness Advocate selbstständig tätig und baust dein eigenes Geschäft auf, nicht als angestellte Person von doTERRA.</p>
+      </header>
+      <div class="business-model__grid">
+        <article class="business-model__card"><span class="business-model__index">01</span><h3>Empfehlen</h3><p>Du lernst Produkte kennen, erklärst sie verständlich und hilfst interessierten Menschen bei einer passenden Auswahl.</p></article>
+        <article class="business-model__card"><span class="business-model__index">02</span><h3>Begleiten</h3><p>Du entwickelst deinen eigenen Kundenkreis. Persönliche Gespräche, Workshops und hilfreiche Inhalte können dabei eine Rolle spielen.</p></article>
+        <article class="business-model__card"><span class="business-model__index">03</span><h3>Weiterentwickeln</h3><p>Wenn du später ein Team aufbauen möchtest, unterstützt du andere Wellness Advocates beim verantwortungsvollen Aufbau ihres eigenen Geschäfts.</p></article>
+      </div>
+      <div class="business-model__disclosure"><h3>Wie funktioniert die Vergütung?</h3><p>Je nach Qualifikation und den geltenden doTERRA-Regeln können Vergütungen aus Produktverkäufen und qualifizierenden Umsätzen der Vertriebsorganisation entstehen. Einnahmen sind nicht garantiert. Zeitaufwand, Ausgaben, mögliche Verluste und die Bedingungen für Provisionen gehören von Anfang an zur Entscheidung.</p><LinkButton href="https://media.doterra.com/eu/de/flyers/compensation-plan.pdf" variant="secondary">Offiziellen europäischen Vergütungsplan ansehen ↗</LinkButton></div>
+    </div>
+  </section>
 
   <section class="section business-values" aria-labelledby="business-values-title">
     <div class="container business-wrap business-values__grid" data-reveal>
@@ -62,20 +97,19 @@ const conversationQuestions = [
     </div>
   </section>
 
-  <section class="section business-fit" aria-labelledby="business-fit-title">
+  <section class="section business-support" aria-labelledby="business-support-title">
     <div class="container business-wrap">
-      <header class="business-heading" data-reveal>
-        <p class="eyebrow">DEIN POTENZIAL</p>
-        <h2 id="business-fit-title">Könnte dieser Weg zu dir passen?</h2>
-        <p>Dieser Weg passt besonders zu dir, wenn du lieber Vertrauen aufbaust, als schnelle Abschlüsse zu suchen. Echtes Produktinteresse, Freude am Lernen und langfristige Begleitung sind wichtiger als ein perfekter Plan.</p>
+      <header class="business-heading">
+        <p class="eyebrow">GEMEINSAM STARTEN</p>
+        <h2 id="business-support-title">Dein eigenes Business. Du musst nicht alles allein herausfinden.</h2>
+        <p>Mein Ansatz ist, dir Orientierung zu geben, damit du deinen eigenen Weg entwickeln kannst. Wir können gemeinsam an diesen drei Bereichen arbeiten:</p>
       </header>
-      <div class="business-fit__grid" data-consultation-cards>
-        {couldFit.map((item,index)=><article class="business-fit-card" data-consultation-card>
-          <span class="business-num" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
-          <p>{item}</p>
-        </article>)}
+      <div class="business-model__grid">
+        <article class="business-model__card"><span class="business-model__index">01</span><h3>Wissen und Sicherheit</h3><p>Produktwissen, verantwortungsvolle Kommunikation und die offiziellen doTERRA-Grundlagen verstehen. Lernen, wie du Fragen beantwortest und wann fachlicher Rat nötig ist.</p></article>
+        <article class="business-model__card"><span class="business-model__index">02</span><h3>Dein erster Kundenkreis</h3><p>Herausfinden, wen du mit deinem Angebot erreichen möchtest. Persönliche Gespräche, kleine Workshops oder digitale Inhalte passend zu deinen Stärken planen.</p></article>
+        <article class="business-model__card"><span class="business-model__index">03</span><h3>Einfacher Aufbau</h3><p>Realistische Ziele, gute Kundenbetreuung und wiederholbare Abläufe entwickeln. Wenn ein Team entsteht, sollen auch andere diese Schritte verstehen und umsetzen können.</p></article>
       </div>
-      <p class="business-fit__note">Es geht um den Aufbau echter Beziehungen, nicht um möglichst schnelles Rekrutieren.</p>
+      <p class="business-journey__note">Welche Begleitung sinnvoll und möglich ist, besprechen wir persönlich. Es gibt kein vorgegebenes Erfolgsprogramm.</p>
     </div>
   </section>
 
@@ -83,13 +117,14 @@ const conversationQuestions = [
     <div class="container business-wrap">
       <header class="business-heading" data-reveal>
         <p class="eyebrow">DEIN WEG</p>
-        <h2 id="business-journey-title">Fünf Schritte zu einer guten Entscheidung.</h2>
-        <p>Ein sinnvoller Start wächst aus eigener Erfahrung. So kannst du herausfinden, ob dir auch die geschäftliche Seite Freude macht.</p>
+        <h2 id="business-journey-title">Vom ersten Gespräch zum eigenen Start.</h2>
+        <p>Du musst dich nicht heute entscheiden. Hier siehst du, wie ein möglicher Einstieg aussehen kann, wenn die Geschäftsmöglichkeit tatsächlich zu dir passt.</p>
       </header>
       <ol class="business-journey__grid" data-consultation-cards>
         {customerFirstSteps.map((step,index)=><li class="business-journey-card" data-consultation-card>
           <span class="business-journey-card__num" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
           <h3>{step.title.replace(/^\d+\.\s*/, "")}</h3>
+          {step.paragraphs.map(paragraph => <p>{paragraph}</p>)}
         </li>)}
       </ol>
       <p class="business-journey__note">Das ist ein möglicher Weg, kein vorgeschriebenes Programm und keine Erfolgsgarantie.</p>
@@ -114,8 +149,8 @@ const conversationQuestions = [
     </div>
   </section>
 
-  <CTASection title="Lass uns deine Business-Idee besprechen." primaryHref="/de/kontakt/" primaryLabel="Business-Gespräch anfragen" secondaryHref="/de/beratung/" secondaryLabel="Zuerst Produkte kennenlernen">
-    <p>Du interessierst dich für doTERRA als mögliche selbstständige Tätigkeit? Schreib mir, was dich daran reizt. Ich erkläre dir den Einstieg persönlich und ohne Einkommensversprechen.</p>
+  <CTASection title="Neugierig, wohin dich das führen könnte?" primaryHref="/de/kontakt/" primaryLabel="Business-Gespräch anfragen" secondaryHref="/de/beratung/" secondaryLabel="Zuerst Produkte kennenlernen">
+    <p>Erzähl mir, was du gerade machst und was du dir von einem eigenen Projekt wünschst. Wir schauen gemeinsam, ob doTERRA dazu passt. Das erste Gespräch ist unverbindlich und verpflichtet dich zu keiner Registrierung.</p>
   </CTASection>
   <section class="compliance-section business-compliance"><div class="container">
     <ComplianceNote label="HINWEIS">

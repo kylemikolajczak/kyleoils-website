@@ -7,7 +7,7 @@
   document.documentElement.dataset.homeCardsInitialized = 'true';
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cards = grids.flatMap(grid => [...grid.querySelectorAll('.intent-card, .next-path-card')]);
-  if (reduced || !('IntersectionObserver' in window)) return;
+  if (reduced || window.matchMedia('(max-width: 800px), (pointer: coarse)').matches || !('IntersectionObserver' in window)) return;
   const root = document.documentElement;
   // Register every card before enabling the enter animation.
   for (const grid of grids) {

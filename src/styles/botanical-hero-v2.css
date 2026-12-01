@@ -304,3 +304,50 @@ body:has(.botanical-hero) .botanical-followup {
 .botanical-hero__essence-vapor-wisps {
   z-index: 2;
 }
+
+/* Static portrait fallback / mobile: no desktop scene, masks or canvases are mounted. */
+.botanical-hero__static {
+  display:none;
+  position:relative;
+  overflow:hidden;
+  height:clamp(280px, 52svh, 510px);
+  background:linear-gradient(155deg,#3b5142 0%,#263d32 62%,#23382d 100%);
+}
+.botanical-hero__static picture {
+  position:absolute;
+  inset:0;
+  display:block;
+}
+.botanical-hero__static img {
+  display:block;
+  position:absolute;
+  left:50%;
+  bottom:0;
+  width:min(145%,760px);
+  height:auto;
+  max-width:none;
+  transform:translateX(-50%);
+}
+.botanical-hero:not([data-enhanced="true"]) {
+  height:auto;
+  min-height:0;
+  padding:0;
+  overflow:hidden;
+}
+.botanical-hero:not([data-enhanced="true"]) .botanical-hero__static {display:block;}
+.botanical-hero:not([data-enhanced="true"]) .botanical-hero__stage {display:none;}
+body:has(.botanical-hero:not([data-enhanced="true"])) .site-header {
+  transform:none;
+  will-change:auto;
+}
+body:has(.botanical-hero:not([data-enhanced="true"])) .botanical-followup {
+  margin-top:0;
+  min-height:0;
+  padding:clamp(2.5rem,5vw,4rem) 0;
+}
+@media (max-width:800px), (pointer:coarse) {
+  body:has(.botanical-hero:not([data-enhanced="true"])) [data-essence-drop] {display:none !important;}
+}
+@media (min-width:801px) {
+  .botanical-hero:not([data-enhanced="true"]) .botanical-hero__static {height:clamp(340px,60svh,590px);}
+}

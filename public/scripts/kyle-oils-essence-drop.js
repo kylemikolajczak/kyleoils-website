@@ -1,6 +1,8 @@
 (() => {
   const root = document.querySelector('[data-essence-drop]');
   if (!root || root.dataset.initialized === 'true') return;
+  // The mobile homepage is deliberately static; do not initialise its decorative drop.
+  if (document.querySelector('[data-botanical-hero]') && matchMedia('(max-width: 800px), (pointer: coarse)').matches) return;
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   if (reduceMotion.matches) return;

@@ -46,6 +46,7 @@
   function fract(x){return x-Math.floor(x);}
   function rand(i,n){return fract(Math.sin((i+1)*127.1+n*311.7)*43758.5453);}
   function layout(){
+    if(!desktop.matches || disableMotion()){syncScroll();return;}
     const r=stage.getBoundingClientRect();
     state.width=Math.round(r.width);state.height=Math.round(r.height);
     const dpr=Math.min(devicePixelRatio||1,1.5);
@@ -269,7 +270,7 @@
   function sample(x,y,time) { addSmoke(x,y,time); }
   function animate(now){
     state.raf=requestAnimationFrame(animate);
-    if(!state.visible||document.hidden)return;
+    if(!desktop.matches || disableMotion() || !state.visible || document.hidden)return;
     drawAromaMist(now);
     if(!state.priority)paint(now);
   }
@@ -312,6 +313,9 @@
       }
       vapor?.reset();
       set('--hero-figure-fade','1');
+      document.body.style.removeProperty('--kyle-home-header-y');
+      if(header)header.style.pointerEvents='';
+      return;
     }
     // Exactly like DarkBrain: header exits only as the opening reaches it.
     const headExit=ease(between(h-opening.getBoundingClientRect().top,0,h));

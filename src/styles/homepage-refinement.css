@@ -390,3 +390,12 @@
     white-space: normal;
   }
 }
+
+/* Static mobile home cards: avoid horizontal overflow from desktop entrance offsets. */
+@media (max-width:800px), (pointer:coarse) {
+  html.home-cards-ready .page-shell:has(> .botanical-hero) :is(.intent-card,.next-path-card)[data-card-motion] {
+    opacity:1 !important;
+    transform:none !important;
+    transition:none;
+  }
+}

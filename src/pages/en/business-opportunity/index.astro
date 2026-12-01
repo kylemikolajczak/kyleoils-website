@@ -2,6 +2,7 @@
 import ComplianceNote from '../../../components/compliance/ComplianceNote.astro';
 import CTASection from '../../../components/cta/CTASection.astro';
 import HeroSplit from '../../../components/sections/HeroSplit.astro';
+import LinkButton from '../../../components/global/LinkButton.astro';
 import PageLayout from '../../../layouts/PageLayout.astro';
 import '../../../styles/business-opportunity-refined.css';
 
@@ -14,19 +15,19 @@ const responsiblePractice = [
 ];
 
 const couldFit = [
-  'You genuinely enjoy doTERRA products and sharing your experience.',
-  'You like helping people with clear, honest guidance.',
-  'You are curious, willing to learn and comfortable asking questions.',
-  'You value a responsible, long-term approach.',
-  'You want to understand products and customers before building a team.',
+  'You are the person who recommends things to friends because you genuinely enjoy using them.',
+  'You want to develop a project of your own alongside your current work, one step at a time.',
+  'You already work with people, perhaps in wellness, and want to explore a complementary offering.',
+  'You enjoy learning new things and sharing what you learn in a clear, practical way.',
+  'You want to build lasting customer relationships and may eventually wish to support a team of your own.',
 ];
 
 const customerFirstSteps = [
-  { title: '1. Get to know doTERRA', paragraphs: [] },
-  { title: '2. Understand products and starter kits', paragraphs: [] },
-  { title: '3. Find your own routines', paragraphs: [] },
-  { title: '4. Gain experience and talk through questions', paragraphs: [] },
-  { title: '5. Only then consider a possible business role', paragraphs: [] },
+  { title: '1. Get to know each other', paragraphs: ['Talk about your motivation and what you hope to build through a business of your own.'] },
+  { title: '2. Experience the products', paragraphs: ['Explore doTERRA, the products and responsible use through your own experience.'] },
+  { title: '3. Understand the model', paragraphs: ['Review the responsibilities, agreement, costs, compensation and applicable rules before deciding.'] },
+  { title: '4. Make an informed choice', paragraphs: ['If it fits, we can discuss registration and a realistic first plan.'] },
+  { title: '5. Support your customers', paragraphs: ['Build your customer base gradually. A team is a possible later development, not a compulsory first step.'] },
 ];
 
 const conversationQuestions = [
@@ -39,11 +40,45 @@ const conversationQuestions = [
 ---
 
 <PageLayout lang="en" title="The doTERRA Business Opportunity | Kyle Oils" description="Honest guidance on the doTERRA business opportunity: understand products first, support people responsibly and place expectations in a realistic context.">
-  <HeroSplit title="The doTERRA Business Opportunity" primaryHref="/en/contact/" primaryLabel="Discuss the Business Opportunity" secondaryHref="/en/consultation/" secondaryLabel="Request Guidance First" imageSrc="/assets/images/business/business-kyle-hero.jpg" imageAlt="Kyle in a calm working environment" imageWidth={1023} imageHeight={1537} imagePosition="66% center">
-    <p class="core-message">Build something of your own, rooted in what you love.</p>
-    <p>Are you the person friends turn to for recommendations because you share what you genuinely enjoy? If you like learning about essential oils and helping people make their own decisions, the doTERRA business opportunity may be worth exploring.</p>
-    <p>I can explain what getting started involves, the responsibilities of a Wellness Advocate and what matters for a sustainable long-term approach.</p>
+  <HeroSplit title="Build something of your own around what you love." primaryHref="/en/contact/" primaryLabel="Let's talk about it" secondaryHref="#business-model" secondaryLabel="How it works" imageSrc="/assets/images/business/business-kyle-hero.jpg" imageAlt="Kyle in a calm working environment" imageWidth={1023} imageHeight={1537} imagePosition="66% center">
+    <p class="core-message">For people who naturally share the things they genuinely believe in.</p>
+    <p>Are you the person friends turn to for recommendations because you try things for yourself first? Perhaps you want to build something alongside your current job, or bring a new dimension to your work in wellness.</p>
+    <p>As an independent doTERRA Wellness Advocate, you can build your own business around essential oils, education and personal customer care. I can help you explore what that path could look like.</p>
   </HeroSplit>
+
+
+  <section class="section business-fit" aria-labelledby="business-fit-title">
+    <div class="container business-wrap">
+      <header class="business-heading" data-reveal>
+        <p class="eyebrow">DOES THIS SOUND LIKE YOU?</p>
+        <h2 id="business-fit-title">Perhaps this is your kind of opportunity.</h2>
+        <p>There is no single background that makes someone right for this. What matters is whether this way of working appeals to you.</p>
+      </header>
+      <div class="business-fit__grid" data-consultation-cards>
+        {couldFit.map((item,index)=><article class="business-fit-card" data-consultation-card>
+          <span class="business-num" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
+          <p>{item}</p>
+        </article>)}
+      </div>
+      <p class="business-fit__note">You do not need to recognise yourself in every statement. Genuine product interest and a willingness to take responsibility matter most.</p>
+    </div>
+  </section>
+
+  <section class="section business-model" id="business-model" aria-labelledby="business-model-title">
+    <div class="container business-wrap">
+      <header class="business-heading">
+        <p class="eyebrow">THE BUSINESS MODEL</p>
+        <h2 id="business-model-title">What are you actually building?</h2>
+        <p>doTERRA operates through direct selling with a network marketing compensation model. As a Wellness Advocate, you are self-employed and build your own business rather than becoming an employee of doTERRA.</p>
+      </header>
+      <div class="business-model__grid">
+        <article class="business-model__card"><span class="business-model__index">01</span><h3>Share</h3><p>Get to know the products, explain them clearly and help interested people make informed choices.</p></article>
+        <article class="business-model__card"><span class="business-model__index">02</span><h3>Support</h3><p>Develop your own customer base. Personal conversations, workshops and helpful content can all play a part.</p></article>
+        <article class="business-model__card"><span class="business-model__index">03</span><h3>Develop</h3><p>If you later choose to build a team, support other Wellness Advocates as they develop their own businesses responsibly.</p></article>
+      </div>
+      <div class="business-model__disclosure"><h3>How does compensation work?</h3><p>Depending on qualification and applicable doTERRA rules, compensation may come from product sales and qualifying sales volume within your sales organisation. Income is not guaranteed. Time, expenses, potential losses and the conditions for earning commissions all belong in the decision from the start.</p><LinkButton href="https://media.doterra.com/eu/en/flyers/compensation-plan.pdf" variant="secondary">View the official European compensation plan ↗</LinkButton></div>
+    </div>
+  </section>
 
   <section class="section business-values" aria-labelledby="business-values-title">
     <div class="container business-wrap business-values__grid" data-reveal>
@@ -62,20 +97,19 @@ const conversationQuestions = [
     </div>
   </section>
 
-  <section class="section business-fit" aria-labelledby="business-fit-title">
+  <section class="section business-support" aria-labelledby="business-support-title">
     <div class="container business-wrap">
-      <header class="business-heading" data-reveal>
-        <p class="eyebrow">IS IT FOR YOU?</p>
-        <h2 id="business-fit-title">Could this be your kind of opportunity?</h2>
-        <p>This path may suit you if you prefer building trust to chasing quick sales. Genuine interest in the products, curiosity and long-term customer care matter more than having a perfect plan.</p>
+      <header class="business-heading">
+        <p class="eyebrow">GETTING STARTED TOGETHER</p>
+        <h2 id="business-support-title">Your own business. You do not have to figure everything out alone.</h2>
+        <p>My approach is to give you guidance so you can develop your own way of working. These are three areas we can explore together:</p>
       </header>
-      <div class="business-fit__grid" data-consultation-cards>
-        {couldFit.map((item,index)=><article class="business-fit-card" data-consultation-card>
-          <span class="business-num" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
-          <p>{item}</p>
-        </article>)}
+      <div class="business-model__grid">
+        <article class="business-model__card"><span class="business-model__index">01</span><h3>Knowledge and safety</h3><p>Understand the products, responsible communication and the official doTERRA essentials. Learn how to answer questions and when professional advice is needed.</p></article>
+        <article class="business-model__card"><span class="business-model__index">02</span><h3>Your first customers</h3><p>Identify the people you want to reach. Explore personal conversations, small workshops or digital content that suit your strengths.</p></article>
+        <article class="business-model__card"><span class="business-model__index">03</span><h3>Simple systems</h3><p>Develop realistic goals, good customer care and repeatable routines. If a team develops, other people should be able to understand and follow those steps too.</p></article>
       </div>
-      <p class="business-fit__note">The aim is to build lasting relationships, not recruit people as quickly as possible.</p>
+      <p class="business-journey__note">We can discuss what support is appropriate and available for your situation. There is no prescribed programme for success.</p>
     </div>
   </section>
 
@@ -83,13 +117,14 @@ const conversationQuestions = [
     <div class="container business-wrap">
       <header class="business-heading" data-reveal>
         <p class="eyebrow">YOUR PATH</p>
-        <h2 id="business-journey-title">Five steps toward an informed decision.</h2>
-        <p>A solid starting point grows from personal experience. These steps can help you find out whether the business side genuinely appeals to you.</p>
+        <h2 id="business-journey-title">From a first conversation to your own start.</h2>
+        <p>You do not have to decide today. Here is what a possible start could look like if the opportunity genuinely fits your life.</p>
       </header>
       <ol class="business-journey__grid" data-consultation-cards>
         {customerFirstSteps.map((step,index)=><li class="business-journey-card" data-consultation-card>
           <span class="business-journey-card__num" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
           <h3>{step.title.replace(/^\d+\.\s*/, "")}</h3>
+          {step.paragraphs.map(paragraph => <p>{paragraph}</p>)}
         </li>)}
       </ol>
       <p class="business-journey__note">This is a possible approach, not a mandatory programme or a guarantee of results.</p>
@@ -114,8 +149,8 @@ const conversationQuestions = [
     </div>
   </section>
 
-  <CTASection title="Let’s explore your business idea." primaryHref="/en/contact/" primaryLabel="Ask about the business" secondaryHref="/en/consultation/" secondaryLabel="Explore products first">
-    <p>Thinking about an independent doTERRA business? Tell me what interests you, and I can explain how the opportunity works without making income promises.</p>
+  <CTASection title="Curious where this could take you?" primaryHref="/en/contact/" primaryLabel="Ask about the business" secondaryHref="/en/consultation/" secondaryLabel="Explore products first">
+    <p>Tell me a little about what you do now and what you would like to build for yourself. We can explore whether doTERRA fits. The first conversation is informal, with no obligation to register.</p>
   </CTASection>
   <section class="compliance-section business-compliance"><div class="container">
     <ComplianceNote label="IMPORTANT NOTE">

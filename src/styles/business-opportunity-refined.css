@@ -391,3 +391,82 @@
     white-space:normal;
   }
 }
+
+
+/* Business opportunity: transparent model and practical support, scoped to this page. */
+.page-shell:has(> .business-values) .business-model__grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(.85rem,1.55vw,1.25rem);
+}
+.page-shell:has(> .business-values) .business-model__card {
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:.85rem;
+  padding:clamp(1.4rem,2.4vw,2.1rem);
+  border:1px solid rgba(103,135,109,.22);
+  border-radius:23px;
+  background:var(--business-sage);
+  box-shadow:0 7px 24px rgba(38,62,47,.045);
+}
+.page-shell:has(> .business-values) .business-support .business-model__card {
+  background:var(--business-cream);
+  border-color:rgba(156,140,116,.22);
+}
+.page-shell:has(> .business-values) .business-model__index {
+  font-size:.74rem;
+  font-weight:750;
+  color:#527056;
+  letter-spacing:.12em;
+}
+.page-shell:has(> .business-values) .business-model__card h3,
+.page-shell:has(> .business-values) .business-model__disclosure h3 {
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(1.35rem,1.85vw,1.8rem);
+  font-weight:500;
+  color:var(--business-green);
+  line-height:1.25;
+  margin:0;
+}
+.page-shell:has(> .business-values) .business-model__card p,
+.page-shell:has(> .business-values) .business-model__disclosure p,
+.page-shell:has(> .business-values) .business-journey-card p {
+  color:#465c4c;
+  font-size:.96rem;
+  line-height:1.65;
+  margin:0;
+  overflow-wrap:break-word;
+}
+.page-shell:has(> .business-values) .business-model__disclosure {
+  margin-top:1.35rem;
+  padding:clamp(1.35rem,2.5vw,2rem);
+  border:1px solid rgba(156,140,116,.27);
+  border-radius:22px;
+  background:var(--business-cream);
+  display:grid;
+  gap:.8rem;
+}
+.page-shell:has(> .business-values) .business-model__disclosure .link-button {
+  justify-self:start;
+  max-width:100%;
+  box-sizing:border-box;
+  text-decoration:none;
+  background:var(--business-canvas);
+  margin-top:.4rem;
+}
+.page-shell:has(> .business-values) .business-model__disclosure .link-button:hover {background:var(--business-sage);}
+.page-shell:has(> .business-values) .business-model__disclosure .link-button:focus-visible {outline:2px solid #739875;outline-offset:3px;}
+@media (max-width:490px) {
+  .page-shell:has(> .business-values) .business-model__disclosure .link-button {width:100%;white-space:normal;}
+}
+.page-shell:has(> .business-values) .business-journey-card {gap:.9rem;}
+@media (max-width:850px) {
+  .page-shell:has(> .business-values) .business-model__grid {grid-template-columns:1fr;}
+}
+@media (max-width:490px) {
+  .page-shell:has(> .business-values) .hero h1 {
+    font-size:clamp(2rem,8vw,2.65rem);
+    overflow-wrap:break-word;
+  }
+}
