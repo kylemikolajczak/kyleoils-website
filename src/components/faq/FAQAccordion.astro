@@ -52,6 +52,19 @@ const { items, idPrefix = 'faq' } = Astro.props;
       });
     });
   });
+
+  const openLinkedQuestion = () => {
+    if (!window.location.hash) return;
+    let id: string;
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(id);
+    if (target instanceof HTMLButtonElement && target.closest('[data-faq-accordion]') && target.getAttribute('aria-expanded') === 'false') {
+      target.click();
+      requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+    }
+  };
+  openLinkedQuestion();
+  window.addEventListener('hashchange', openLinkedQuestion);
 </script>
 
 <style>

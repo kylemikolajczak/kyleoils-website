@@ -173,9 +173,18 @@ const starterSets = [
 ];
 
 const decisionGuides = [
-  { title: 'Welches doTERRA Starter-Set passt zu mir?', href: '/de/wissen/produkte-systeme/welches-doterra-starter-set-passt-zu-mir/' },
-  { title: 'LRP Treueprogramm verständlich erklärt', href: '/de/wissen/produkte-systeme/lrp-treueprogramm-ruhig-erklaert/' },
-  { title: 'doTERRA Kundenkonto einfach erklärt', href: '/de/wissen/produkte-systeme/doterra-kundenkonto-einfach-erklaert/' },
+  {
+    "title": "Welches Starter-Set passt zu mir?",
+    "href": "#starter-decision"
+  },
+  {
+    "title": "Monatliche Bestellungen & Treueprogramm",
+    "href": "/de/faq/#allgemeine-fragen-bestellung-button-6"
+  },
+  {
+    "title": "doTERRA Kundenkonto verstehen",
+    "href": "/de/doterra-verstehen/#dt-account-title"
+  }
 ];
 
 const decisionOptions = [
@@ -212,7 +221,7 @@ const decisionOptions = [
       />
     </div>
   </section>
-  <section class="section starter-decision">
+  <section class="section starter-decision" id="starter-decision">
     <div class="container starter-main-container">
       <header class="starter-section-heading" data-reveal><p class="eyebrow">FINDE DEINEN EINSTIEG</p><h2>Welcher Start passt zu dir?</h2><p>Welche dieser vier Aussagen klingt am ehesten nach dir? Entdecke die dazu passende Option.</p></header>
       <div class="starter-decision__grid" data-consultation-cards>
@@ -253,9 +262,9 @@ const decisionOptions = [
   </section>
   <section class="section starter-guides">
     <div class="container starter-main-container">
-      <header class="starter-section-heading" data-reveal><p class="eyebrow">WISSEN VOR DEM KAUF</p><h2>Gut vorbereitet bestellen.</h2><p>Die drei Ratgeber erklären dir Set-Unterschiede, das Kundenkonto und das Treueprogramm.</p></header>
+      <header class="starter-section-heading" data-reveal><p class="eyebrow">WISSEN VOR DEM KAUF</p><h2>Gut vorbereitet bestellen.</h2><p>Hier findest du den Setvergleich, Antworten zu monatlichen Bestellungen und Informationen zum Kundenkonto.</p></header>
       <div class="starter-guides__grid" data-consultation-cards>{decisionGuides.map((guide,index)=><a href={guide.href} class="starter-guides__card" data-consultation-card>
-        <span class="starter-card-index">{String(index+1).padStart(2,"0")}</span><h3>{guide.title}</h3><span class="starter-card-more">Ratgeber öffnen ↗</span>
+        <span class="starter-card-index">{String(index+1).padStart(2,"0")}</span><h3>{guide.title}</h3><span class="starter-card-more">Ansehen ↗</span>
       </a>)}</div>
     </div>
   </section>

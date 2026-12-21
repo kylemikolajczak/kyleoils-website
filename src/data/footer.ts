@@ -11,8 +11,9 @@ export const footerData = {
   knowledgeLinks: [
     additionalNavigation[0],
     additionalNavigation[1],
-    { label: 'Öl-Lexikon', href: '/de/wissen/oel-lexikon/' },
-    { label: 'Sicher anwenden', href: '/de/wissen/sicher-anwenden/' },
+    { label: 'Öl-Lexikon', href: '/de/wissen/#oel-lexikon' },
+    { label: 'Sicher anwenden', href: '/de/wissen/#grundlagen' },
+    { label: 'Gesundheit A–Z', href: '/de/wissen/#gesundheit' },
   ],
   directContactLinks: [
     contactLinks.whatsapp,
@@ -34,8 +35,9 @@ export const englishFooterData = {
   knowledgeLinks: [
     englishAdditionalNavigation[0],
     englishAdditionalNavigation[1],
-    { label: 'Oil Library', href: '/en/knowledge/oil-library/' },
-    { label: 'Safe Use', href: '/en/knowledge/safe-use/' },
+    { label: 'Oil Library', href: '/en/knowledge/#oel-lexikon' },
+    { label: 'Safe Use', href: '/en/knowledge/#grundlagen' },
+    { label: 'Health A–Z', href: '/en/knowledge/#gesundheit' },
   ],
   directContactLinks: [
     englishContactLinks.whatsapp,

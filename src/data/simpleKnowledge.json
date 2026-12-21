@@ -1,0 +1,3136 @@
+{
+  "oils": [
+    {
+      "id": "arborvitae",
+      "name": {
+        "de": "Lebensbaum (Arborvitae)",
+        "en": "Arborvitae (Western red cedar)"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Thuja plicata",
+      "part": {
+        "de": "Holz",
+        "en": "Wood"
+      },
+      "scent": {
+        "de": "Warm, trocken, harzig",
+        "en": "Warm, dry, resinous"
+      },
+      "aliases": [
+        "Arborvitae",
+        "Arborvitae",
+        "Arborvitae",
+        "Lebensbaum",
+        "Thuja plicata",
+        "Western red cedar",
+        "Holzig · Holz",
+        "Woody · Wood",
+        "Thuja plicata"
+      ],
+      "features": []
+    },
+    {
+      "id": "basil",
+      "name": {
+        "de": "Basilikum",
+        "en": "Basil"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Ocimum basilicum",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Grün, süß, würzig",
+        "en": "Green, sweet, spicy"
+      },
+      "aliases": [
+        "Basilikum",
+        "Basil",
+        "Kräuterartig · Blätter",
+        "Herbaceous · Leaves",
+        "Ocimum basilicum"
+      ],
+      "features": []
+    },
+    {
+      "id": "bergamot",
+      "name": {
+        "de": "Bergamotte",
+        "en": "Bergamot"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus bergamia",
+      "part": {
+        "de": "Fruchtschale",
+        "en": "Fruit peel"
+      },
+      "scent": {
+        "de": "Hell, blumig, bittersüß",
+        "en": "Bright, floral, bittersweet"
+      },
+      "aliases": [
+        "Bergamotte",
+        "Bergamot",
+        "Zitrusschale · UV beachten",
+        "Citrus peel · UV caution",
+        "Citrus bergamia"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "birch",
+      "name": {
+        "de": "Birke (Süßbirke)",
+        "en": "Birch"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Betula lenta",
+      "part": {
+        "de": "Rinde",
+        "en": "Bark"
+      },
+      "scent": {
+        "de": "Süß, wintergrünartig",
+        "en": "Sweet, wintergreen-like"
+      },
+      "aliases": [
+        "Birke",
+        "Birch",
+        "Methylsalicylat",
+        "Methyl salicylate",
+        "Betula lenta"
+      ],
+      "features": [
+        {
+          "de": "Methylsalicylat",
+          "en": "Methyl salicylate"
+        }
+      ]
+    },
+    {
+      "id": "blue-tansy",
+      "name": {
+        "de": "Blauer Rainfarn",
+        "en": "Blue Tansy"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Tanacetum annuum",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Süß, kräuterartig, fruchtig",
+        "en": "Sweet, herbal, fruity"
+      },
+      "aliases": [
+        "Blauer Rainfarn",
+        "Blue tansy",
+        "Kräuterartig · Blühende oberirdische Pflanzenteile",
+        "Herbaceous · Flowering aerial parts",
+        "Tanacetum annuum"
+      ],
+      "features": []
+    },
+    {
+      "id": "cilantro-leaf",
+      "name": {
+        "de": "Cilantro",
+        "en": "Cilantro Leaf"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Coriandrum sativum",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Grün, frisch, herb",
+        "en": "Green, fresh, sharp"
+      },
+      "aliases": [
+        "Cilantro",
+        "Cilantro leaf",
+        "Cilantro",
+        "Korianderblatt",
+        "Kräuterartig · Blätter",
+        "Herbaceous · Leaves",
+        "Coriandrum sativum"
+      ],
+      "features": []
+    },
+    {
+      "id": "citronella",
+      "name": {
+        "de": "Citronella",
+        "en": "Citronella"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Cymbopogon spp.",
+      "part": {
+        "de": "Gras",
+        "en": "Grass"
+      },
+      "scent": {
+        "de": "Zitronig, grasig, herb",
+        "en": "Lemony, grassy, sharp"
+      },
+      "aliases": [
+        "Citronella",
+        "Citronella",
+        "Kräuterartig · Gras",
+        "Herbaceous · Grass",
+        "Cymbopogon spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "copaiba",
+      "name": {
+        "de": "Copaiba",
+        "en": "Copaiba"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Copaifera spp.",
+      "part": {
+        "de": "Ölharz",
+        "en": "Oleoresin"
+      },
+      "scent": {
+        "de": "Sanft, balsamisch, holzig",
+        "en": "Soft, balsamic, woody"
+      },
+      "aliases": [
+        "Copaiba",
+        "Copaiba",
+        "Holzig · Ölharz",
+        "Woody · Oleoresin",
+        "Copaifera spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "dill",
+      "name": {
+        "de": "Dill",
+        "en": "Dill"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Anethum graveolens",
+      "part": {
+        "de": "Samen oder oberirdische Pflanzenteile",
+        "en": "Seeds or aerial parts"
+      },
+      "scent": {
+        "de": "Grün, süß, anisartig",
+        "en": "Green, sweet, anise-like"
+      },
+      "aliases": [
+        "Dill",
+        "Dill",
+        "Kräuterartig · Samen oder oberirdische Pflanzenteile",
+        "Herbaceous · Seeds or aerial parts",
+        "Anethum graveolens"
+      ],
+      "features": []
+    },
+    {
+      "id": "douglas-fir",
+      "name": {
+        "de": "Douglas-Tanne",
+        "en": "Douglas Fir"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Pseudotsuga menziesii",
+      "part": {
+        "de": "Nadeln und Zweige",
+        "en": "Needles and twigs"
+      },
+      "scent": {
+        "de": "Frisch, nadelig, zitrusartig",
+        "en": "Fresh, coniferous, citrus-like"
+      },
+      "aliases": [
+        "Douglas-Tanne",
+        "Douglas fir",
+        "Douglasie",
+        "Douglas Tanne",
+        "Holzig · Nadeln und Zweige",
+        "Woody · Needles and twigs",
+        "Pseudotsuga menziesii"
+      ],
+      "features": []
+    },
+    {
+      "id": "eucalyptus",
+      "name": {
+        "de": "Eukalyptus",
+        "en": "Eucalyptus"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Eucalyptus spp.",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Frisch, herb, kampferartig",
+        "en": "Fresh, sharp, camphoraceous"
+      },
+      "aliases": [
+        "Eukalyptus",
+        "Eucalyptus",
+        "Kräuterartig · Blätter",
+        "Herbaceous · Leaves",
+        "Eucalyptus spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "fennel",
+      "name": {
+        "de": "Fenchel",
+        "en": "Fennel"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Foeniculum vulgare",
+      "part": {
+        "de": "Frucht (Samen)",
+        "en": "Fruit (seed)"
+      },
+      "scent": {
+        "de": "Süß, lakritzartig",
+        "en": "Sweet, licorice-like"
+      },
+      "aliases": [
+        "Fenchel",
+        "Fennel",
+        "Würzig · Frucht (Samen)",
+        "Spice · Fruit (seed)",
+        "Foeniculum vulgare"
+      ],
+      "features": []
+    },
+    {
+      "id": "geranium",
+      "name": {
+        "de": "Geranie",
+        "en": "Geranium"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Pelargonium graveolens",
+      "part": {
+        "de": "Blätter und oberirdische Teile",
+        "en": "Leaves and aerial parts"
+      },
+      "scent": {
+        "de": "Rosig, grün, blättrig",
+        "en": "Rosy, green, leafy"
+      },
+      "aliases": [
+        "Geranie",
+        "Geranium",
+        "Blumig · Blätter und oberirdische Teile",
+        "Floral · Leaves and aerial parts",
+        "Pelargonium graveolens"
+      ],
+      "features": [
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "grapefruit",
+      "name": {
+        "de": "Grapefruit",
+        "en": "Grapefruit"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus × paradisi",
+      "part": {
+        "de": "Fruchtschale",
+        "en": "Fruit peel"
+      },
+      "scent": {
+        "de": "Hell, herb, bittersüß",
+        "en": "Bright, tart, bitter-sweet"
+      },
+      "aliases": [
+        "Grapefruit",
+        "Grapefruit",
+        "Zitrusschale · UV beachten",
+        "Citrus peel · UV caution",
+        "Citrus × paradisi"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "green-mandarin",
+      "name": {
+        "de": "Grüne Mandarine",
+        "en": "Green Mandarin"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus reticulata",
+      "part": {
+        "de": "Unreife Fruchtschale",
+        "en": "Unripe fruit peel"
+      },
+      "scent": {
+        "de": "Frisch, grün, zitrusartig",
+        "en": "Fresh, green, citrus"
+      },
+      "aliases": [
+        "Grüne Mandarine",
+        "Green mandarin",
+        "Grüne Mandarine",
+        "Zitrus · Unreife Fruchtschale",
+        "Citrus · Unripe fruit peel",
+        "Citrus reticulata"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "spikenard",
+      "name": {
+        "de": "Indische Narde",
+        "en": "Spikenard"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Nardostachys jatamansi",
+      "part": {
+        "de": "Wurzeln und Rhizome",
+        "en": "Roots and rhizomes"
+      },
+      "scent": {
+        "de": "Erdig, tief, dicht",
+        "en": "Earthy, deep, dense"
+      },
+      "aliases": [
+        "Indische Narde",
+        "Spikenard",
+        "Holzig · Wurzeln und Rhizome",
+        "Woody · Roots and rhizomes",
+        "Nardostachys jatamansi"
+      ],
+      "features": []
+    },
+    {
+      "id": "ginger",
+      "name": {
+        "de": "Ingwer",
+        "en": "Ginger"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Zingiber officinale",
+      "part": {
+        "de": "Rhizom",
+        "en": "Rhizome"
+      },
+      "scent": {
+        "de": "Warm, scharf, würzig",
+        "en": "Warm, sharp, spicy"
+      },
+      "aliases": [
+        "Ingwer",
+        "Ginger",
+        "Würzig · Rhizom",
+        "Spice · Rhizome",
+        "Zingiber officinale"
+      ],
+      "features": []
+    },
+    {
+      "id": "jasmine",
+      "name": {
+        "de": "Jasmin",
+        "en": "Jasmine"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Jasminum spp.",
+      "part": {
+        "de": "Blüten",
+        "en": "Flowers"
+      },
+      "scent": {
+        "de": "Reich, süß, intensiv blumig",
+        "en": "Rich, sweet, intensely floral"
+      },
+      "aliases": [
+        "Jasmin",
+        "Jasmine",
+        "Blumig · Blüten",
+        "Floral · Flowers",
+        "Jasminum spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "cardamom",
+      "name": {
+        "de": "Kardamom",
+        "en": "Cardamom"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Elettaria cardamomum",
+      "part": {
+        "de": "Samen",
+        "en": "Seeds"
+      },
+      "scent": {
+        "de": "Warm, frisch, leicht kampferartig",
+        "en": "Warm, fresh, slightly camphoraceous"
+      },
+      "aliases": [
+        "Kardamom",
+        "Cardamom",
+        "Würzig · Samen",
+        "Spice · Seeds",
+        "Elettaria cardamomum"
+      ],
+      "features": []
+    },
+    {
+      "id": "coriander-seed",
+      "name": {
+        "de": "Koriandersamen",
+        "en": "Coriander Seed"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Coriandrum sativum",
+      "part": {
+        "de": "Frucht (Samen)",
+        "en": "Fruit (seed)"
+      },
+      "scent": {
+        "de": "Warm, süß, leicht holzig",
+        "en": "Warm, sweet, lightly woody"
+      },
+      "aliases": [
+        "Koriandersamen",
+        "Coriander seed",
+        "Koriandersamen (Cilantro)",
+        "Würzig · Frucht (Samen)",
+        "Spice · Fruit (seed)",
+        "Coriandrum sativum"
+      ],
+      "features": []
+    },
+    {
+      "id": "turmeric",
+      "name": {
+        "de": "Kurkuma",
+        "en": "Turmeric"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Curcuma longa",
+      "part": {
+        "de": "Rhizom",
+        "en": "Rhizome"
+      },
+      "scent": {
+        "de": "Erdig, warm, holzig",
+        "en": "Earthy, warm, woody"
+      },
+      "aliases": [
+        "Kurkuma",
+        "Turmeric",
+        "Kurkuma (Turmeric)",
+        "Kurkuma",
+        "Würzig · Rhizom",
+        "Spice · Rhizome",
+        "Curcuma longa"
+      ],
+      "features": []
+    },
+    {
+      "id": "lavender",
+      "name": {
+        "de": "Lavendel",
+        "en": "Lavender"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Lavandula angustifolia",
+      "part": {
+        "de": "Blütenspitzen",
+        "en": "Flowering tops"
+      },
+      "scent": {
+        "de": "Sanft blumig, kräuterartig",
+        "en": "Soft floral, herbaceous"
+      },
+      "aliases": [
+        "Lavendel",
+        "Lavender",
+        "Blumig · Blütenspitzen",
+        "Floral · Flowering tops",
+        "Lavandula angustifolia"
+      ],
+      "features": []
+    },
+    {
+      "id": "lime",
+      "name": {
+        "de": "Limette",
+        "en": "Lime"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus aurantiifolia",
+      "part": {
+        "de": "Fruchtschale",
+        "en": "Fruit peel"
+      },
+      "scent": {
+        "de": "Herb, frisch, grün",
+        "en": "Sharp, fresh, green"
+      },
+      "aliases": [
+        "Limette",
+        "Lime",
+        "Zitrusschale · UV beachten",
+        "Citrus peel · UV caution",
+        "Citrus aurantiifolia"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "magnolia",
+      "name": {
+        "de": "Magnolie",
+        "en": "Magnolia"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Magnolia × alba",
+      "part": {
+        "de": "Blüten oder Blätter",
+        "en": "Flowers or leaves"
+      },
+      "scent": {
+        "de": "Sanft, süß, blumig",
+        "en": "Soft, sweet, floral"
+      },
+      "aliases": [
+        "Magnolie",
+        "Magnolia",
+        "Blumig · Blüten oder Blätter",
+        "Floral · Flowers or leaves",
+        "Magnolia × alba"
+      ],
+      "features": []
+    },
+    {
+      "id": "marjoram",
+      "name": {
+        "de": "Majoran",
+        "en": "Marjoram"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Origanum majorana",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Warm, grün, weich",
+        "en": "Warm, green, soft"
+      },
+      "aliases": [
+        "Majoran",
+        "Marjoram",
+        "Kräuterartig · Blühende oberirdische Pflanzenteile",
+        "Herbaceous · Flowering aerial parts",
+        "Origanum majorana"
+      ],
+      "features": []
+    },
+    {
+      "id": "mandarin",
+      "name": {
+        "de": "Mandarine",
+        "en": "Mandarin"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus reticulata",
+      "part": {
+        "de": "Reife Fruchtschale",
+        "en": "Ripe fruit peel"
+      },
+      "scent": {
+        "de": "Süß, rund, zitrusartig",
+        "en": "Sweet, rounded, citrus"
+      },
+      "aliases": [
+        "Mandarine",
+        "Mandarin",
+        "Zitrus · Reife Fruchtschale",
+        "Citrus · Ripe fruit peel",
+        "Citrus reticulata"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "melissa",
+      "name": {
+        "de": "Melisse",
+        "en": "Melissa"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Melissa officinalis",
+      "part": {
+        "de": "Blätter und oberirdische Teile",
+        "en": "Leaves and aerial parts"
+      },
+      "scent": {
+        "de": "Hell, zitronig, grün",
+        "en": "Bright, lemony, green"
+      },
+      "aliases": [
+        "Melisse",
+        "Melissa / lemon balm",
+        "Kräuterartig · Blätter und oberirdische Teile",
+        "Herbaceous · Leaves and aerial parts",
+        "Melissa officinalis"
+      ],
+      "features": []
+    },
+    {
+      "id": "clary-sage",
+      "name": {
+        "de": "Muskatellersalbei",
+        "en": "Clary Sage"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Salvia sclarea",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Erdig, krautig, süß",
+        "en": "Earthy, herbal, sweet"
+      },
+      "aliases": [
+        "Muskatellersalbei",
+        "Clary sage",
+        "Kräuterartig · Blühende oberirdische Pflanzenteile",
+        "Herbaceous · Flowering aerial parts",
+        "Salvia sclarea"
+      ],
+      "features": []
+    },
+    {
+      "id": "myrrh",
+      "name": {
+        "de": "Myrrhe",
+        "en": "Myrrh"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Commiphora spp.",
+      "part": {
+        "de": "Harz",
+        "en": "Resin"
+      },
+      "scent": {
+        "de": "Warm, bitter, balsamisch",
+        "en": "Warm, bitter, balsamic"
+      },
+      "aliases": [
+        "Myrrhe",
+        "Myrrh",
+        "Holzig · Harz",
+        "Woody · Resin",
+        "Commiphora spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "clove",
+      "name": {
+        "de": "Nelke",
+        "en": "Clove"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Syzygium aromaticum",
+      "part": {
+        "de": "Knospen, Blätter oder Stängel",
+        "en": "Buds, leaf or stem"
+      },
+      "scent": {
+        "de": "Warm, intensiv, würzig",
+        "en": "Warm, intense, spicy"
+      },
+      "aliases": [
+        "Nelke",
+        "Clove",
+        "Heißes Öl",
+        "Hot oil",
+        "Syzygium aromaticum"
+      ],
+      "features": [
+        {
+          "de": "Heißes Öl",
+          "en": "Hot oil"
+        },
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "neroli",
+      "name": {
+        "de": "Neroli",
+        "en": "Neroli"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Citrus aurantium",
+      "part": {
+        "de": "Bitterorangenblüten",
+        "en": "Bitter orange flowers"
+      },
+      "scent": {
+        "de": "Frisch, honigartig, blumig",
+        "en": "Fresh, honeyed, floral"
+      },
+      "aliases": [
+        "Neroli",
+        "Neroli",
+        "Bitterorange · Bitterorangenblüten",
+        "Bitter orange · Bitter orange flowers",
+        "Citrus aurantium"
+      ],
+      "features": []
+    },
+    {
+      "id": "oregano",
+      "name": {
+        "de": "Oregano",
+        "en": "Oregano"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Origanum vulgare",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Herb, kräftig, krautig",
+        "en": "Sharp, pungent, herbal"
+      },
+      "aliases": [
+        "Oregano",
+        "Oregano",
+        "Heißes Öl",
+        "Hot oil",
+        "Origanum vulgare",
+        "Origano",
+        "Carvacrol",
+        "Thymol"
+      ],
+      "features": [
+        {
+          "de": "Heißes Öl",
+          "en": "Hot oil"
+        },
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "patchouli",
+      "name": {
+        "de": "Patchouli",
+        "en": "Patchouli"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Pogostemon cablin",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Erdig, reich, moschusartig",
+        "en": "Earthy, rich, musky"
+      },
+      "aliases": [
+        "Patchouli",
+        "Patchouli",
+        "Holzig · Blätter",
+        "Woody · Leaves",
+        "Pogostemon cablin"
+      ],
+      "features": []
+    },
+    {
+      "id": "petitgrain",
+      "name": {
+        "de": "Petitgrain",
+        "en": "Petitgrain"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus aurantium",
+      "part": {
+        "de": "Bitterorangenblätter und Zweige",
+        "en": "Bitter orange leaves and twigs"
+      },
+      "scent": {
+        "de": "Grün, zitrusartig, blumig",
+        "en": "Green, citrus, floral"
+      },
+      "aliases": [
+        "Petitgrain",
+        "Petitgrain",
+        "Bitterorange · Bitterorangenblätter und Zweige",
+        "Bitter orange · Bitter orange leaves and twigs",
+        "Citrus aurantium"
+      ],
+      "features": []
+    },
+    {
+      "id": "peppermint",
+      "name": {
+        "de": "Pfefferminze",
+        "en": "Peppermint"
+      },
+      "family": {
+        "de": "Minzig",
+        "en": "Mint"
+      },
+      "botanical": "Mentha × piperita",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Kühl, frisch, mentholartig",
+        "en": "Cool, crisp, menthol-like"
+      },
+      "aliases": [
+        "Pfefferminze",
+        "Peppermint",
+        "Pfefferminze",
+        "Pfefferminz",
+        "Minzig · Blühende oberirdische Pflanzenteile",
+        "Mint · Flowering aerial parts",
+        "Mentha × piperita"
+      ],
+      "features": []
+    },
+    {
+      "id": "pink-pepper",
+      "name": {
+        "de": "Pinker Pfeffer",
+        "en": "Pink Pepper"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Schinus molle",
+      "part": {
+        "de": "Frucht",
+        "en": "Fruit"
+      },
+      "scent": {
+        "de": "Hell, pfeffrig, fruchtig",
+        "en": "Bright, peppery, fruity"
+      },
+      "aliases": [
+        "Pinker Pfeffer",
+        "Pink pepper",
+        "Pinker Pfeffer",
+        "Rosa Pfeffer",
+        "Würzig · Frucht",
+        "Spice · Fruit",
+        "Schinus molle"
+      ],
+      "features": []
+    },
+    {
+      "id": "ravintsara",
+      "name": {
+        "de": "Ravintsara",
+        "en": "Ravintsara"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Cinnamomum camphora",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Frisch, kampferartig",
+        "en": "Fresh, camphoraceous"
+      },
+      "aliases": [
+        "Ravintsara",
+        "Ravintsara",
+        "Kräuterartig · Blätter",
+        "Herbaceous · Leaves",
+        "Cinnamomum camphora"
+      ],
+      "features": []
+    },
+    {
+      "id": "roman-chamomile",
+      "name": {
+        "de": "Römische Kamille",
+        "en": "Roman Chamomile"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Chamaemelum nobile",
+      "part": {
+        "de": "Blüten",
+        "en": "Flowers"
+      },
+      "scent": {
+        "de": "Sanft, apfelartig, krautig",
+        "en": "Soft, apple-like, herbal"
+      },
+      "aliases": [
+        "Römische Kamille",
+        "Roman chamomile",
+        "Blumig · Blüten",
+        "Floral · Flowers",
+        "Chamaemelum nobile"
+      ],
+      "features": []
+    },
+    {
+      "id": "rose",
+      "name": {
+        "de": "Rose",
+        "en": "Rose"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Rosa damascena",
+      "part": {
+        "de": "Blütenblätter",
+        "en": "Petals"
+      },
+      "scent": {
+        "de": "Reich, sanft, blumig",
+        "en": "Rich, soft, floral"
+      },
+      "aliases": [
+        "Rose",
+        "Rose",
+        "Blumig · Blütenblätter",
+        "Floral · Petals",
+        "Rosa damascena"
+      ],
+      "features": []
+    },
+    {
+      "id": "rosemary",
+      "name": {
+        "de": "Rosmarin",
+        "en": "Rosemary"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Salvia rosmarinus",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Frisch, holzig, krautig",
+        "en": "Fresh, woody, herbal"
+      },
+      "aliases": [
+        "Rosmarin",
+        "Rosemary",
+        "Kräuterartig · Blühende oberirdische Pflanzenteile",
+        "Herbaceous · Flowering aerial parts",
+        "Salvia rosmarinus"
+      ],
+      "features": []
+    },
+    {
+      "id": "sandalwood",
+      "name": {
+        "de": "Sandelholz",
+        "en": "Sandalwood"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Santalum spp.",
+      "part": {
+        "de": "Kernholz",
+        "en": "Heartwood"
+      },
+      "scent": {
+        "de": "Sanft, cremig, holzig",
+        "en": "Soft, creamy, woody"
+      },
+      "aliases": [
+        "Sandelholz",
+        "Sandalwood",
+        "Holzig · Kernholz",
+        "Woody · Heartwood",
+        "Santalum spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "yarrow",
+      "name": {
+        "de": "Schafgarbe",
+        "en": "Yarrow"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Achillea millefolium",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Krautig, grün, leicht süß",
+        "en": "Herbal, green, slightly sweet"
+      },
+      "aliases": [
+        "Schafgarbe",
+        "Yarrow",
+        "Kräuterartig · Blühende oberirdische Pflanzenteile",
+        "Herbaceous · Flowering aerial parts",
+        "Achillea millefolium"
+      ],
+      "features": []
+    },
+    {
+      "id": "black-spruce",
+      "name": {
+        "de": "Schwarzfichte",
+        "en": "Black Spruce"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Picea mariana",
+      "part": {
+        "de": "Nadeln und Zweige",
+        "en": "Needles and twigs"
+      },
+      "scent": {
+        "de": "Frisch, harzig, waldartig",
+        "en": "Fresh, resinous, forest-like"
+      },
+      "aliases": [
+        "Schwarzfichte",
+        "Black spruce",
+        "Holzig · Nadeln und Zweige",
+        "Woody · Needles and twigs",
+        "Picea mariana"
+      ],
+      "features": []
+    },
+    {
+      "id": "black-pepper",
+      "name": {
+        "de": "Schwarzer Pfeffer",
+        "en": "Black Pepper"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Piper nigrum",
+      "part": {
+        "de": "Frucht",
+        "en": "Fruit"
+      },
+      "scent": {
+        "de": "Trocken, warm, pfeffrig",
+        "en": "Dry, warm, peppery"
+      },
+      "aliases": [
+        "Schwarzer Pfeffer",
+        "Black pepper",
+        "Würzig · Frucht",
+        "Spice · Fruit",
+        "Piper nigrum"
+      ],
+      "features": [
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "celery-seed",
+      "name": {
+        "de": "Selleriesamen",
+        "en": "Celery Seed"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Apium graveolens",
+      "part": {
+        "de": "Frucht (Samen)",
+        "en": "Fruit (seed)"
+      },
+      "scent": {
+        "de": "Warm, grün, erdig",
+        "en": "Warm, green, earthy"
+      },
+      "aliases": [
+        "Selleriesamen",
+        "Celery seed",
+        "Würzig · Frucht (Samen)",
+        "Spice · Fruit (seed)",
+        "Apium graveolens"
+      ],
+      "features": []
+    },
+    {
+      "id": "siberian-fir",
+      "name": {
+        "de": "Sibirische Tanne",
+        "en": "Siberian Fir"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Abies sibirica",
+      "part": {
+        "de": "Nadeln und Zweige",
+        "en": "Needles and twigs"
+      },
+      "scent": {
+        "de": "Frisch, nadelig, süß",
+        "en": "Fresh, coniferous, sweet"
+      },
+      "aliases": [
+        "Sibirische Tanne",
+        "Siberian fir",
+        "Holzig · Nadeln und Zweige",
+        "Woody · Needles and twigs",
+        "Abies sibirica"
+      ],
+      "features": []
+    },
+    {
+      "id": "spearmint",
+      "name": {
+        "de": "Spearmint",
+        "en": "Spearmint"
+      },
+      "family": {
+        "de": "Minzig",
+        "en": "Mint"
+      },
+      "botanical": "Mentha spicata",
+      "part": {
+        "de": "Blätter und Blütenspitzen",
+        "en": "Leaves and flowering tops"
+      },
+      "scent": {
+        "de": "Süß, weich, minzig",
+        "en": "Sweet, soft, minty"
+      },
+      "aliases": [
+        "Spearmint",
+        "Spearmint",
+        "Spearmint",
+        "Grüne Minze",
+        "Minzig · Blätter und Blütenspitzen",
+        "Mint · Leaves and flowering tops",
+        "Mentha spicata"
+      ],
+      "features": []
+    },
+    {
+      "id": "helichrysum",
+      "name": {
+        "de": "Strohblume",
+        "en": "Helichrysum"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Helichrysum italicum",
+      "part": {
+        "de": "Blütenspitzen",
+        "en": "Flowering tops"
+      },
+      "scent": {
+        "de": "Warm, honigartig, trocken krautig",
+        "en": "Warm, honeyed, dry herbal"
+      },
+      "aliases": [
+        "Strohblume",
+        "Helichrysum",
+        "Immortelle",
+        "Strohblume",
+        "Kräuterartig · Blütenspitzen",
+        "Herbaceous · Flowering tops",
+        "Helichrysum italicum"
+      ],
+      "features": []
+    },
+    {
+      "id": "tea-tree",
+      "name": {
+        "de": "Teebaum",
+        "en": "Tea Tree"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Melaleuca alternifolia",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Frisch, herb, holzig",
+        "en": "Fresh, medicinal, woody"
+      },
+      "aliases": [
+        "Teebaum",
+        "Tea tree",
+        "Teebaum",
+        "Melaleuca",
+        "Kräuterartig · Blätter",
+        "Herbaceous · Leaves",
+        "Melaleuca alternifolia"
+      ],
+      "features": []
+    },
+    {
+      "id": "thyme",
+      "name": {
+        "de": "Thymian",
+        "en": "Thyme"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Thymus vulgaris",
+      "part": {
+        "de": "Blühende oberirdische Pflanzenteile",
+        "en": "Flowering aerial parts"
+      },
+      "scent": {
+        "de": "Warm, scharf, krautig",
+        "en": "Warm, sharp, herbal"
+      },
+      "aliases": [
+        "Thymian",
+        "Thyme",
+        "Heißes Öl",
+        "Hot oil",
+        "Thymus vulgaris"
+      ],
+      "features": [
+        {
+          "de": "Heißes Öl",
+          "en": "Hot oil"
+        },
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "vetiver",
+      "name": {
+        "de": "Vetiver",
+        "en": "Vetiver"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Chrysopogon zizanioides",
+      "part": {
+        "de": "Wurzeln",
+        "en": "Roots"
+      },
+      "scent": {
+        "de": "Erdig, rauchig, tief",
+        "en": "Earthy, smoky, deep"
+      },
+      "aliases": [
+        "Vetiver",
+        "Vetiver",
+        "Holzig · Wurzeln",
+        "Woody · Roots",
+        "Chrysopogon zizanioides"
+      ],
+      "features": []
+    },
+    {
+      "id": "juniper",
+      "name": {
+        "de": "Wacholderbeere",
+        "en": "Juniper Berry"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Juniperus communis",
+      "part": {
+        "de": "Beerenartige Zapfen",
+        "en": "Berry-like cones"
+      },
+      "scent": {
+        "de": "Klar, harzig, waldartig",
+        "en": "Clean, resinous, forest-like"
+      },
+      "aliases": [
+        "Wacholderbeere",
+        "Juniper berry",
+        "Holzig · Beerenartige Zapfen",
+        "Woody · Berry-like cones",
+        "Juniperus communis"
+      ],
+      "features": []
+    },
+    {
+      "id": "frankincense",
+      "name": {
+        "de": "Weihrauch",
+        "en": "Frankincense"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Boswellia spp.",
+      "part": {
+        "de": "Harz",
+        "en": "Resin"
+      },
+      "scent": {
+        "de": "Balsamisch, trocken, harzig",
+        "en": "Balsamic, dry, resinous"
+      },
+      "aliases": [
+        "Weihrauch",
+        "Frankincense",
+        "Weihrauch",
+        "Frankincense",
+        "Holzig · Harz",
+        "Woody · Resin",
+        "Boswellia spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "wild-orange",
+      "name": {
+        "de": "Wildorange",
+        "en": "Wild Orange"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus sinensis",
+      "part": {
+        "de": "Fruchtschale",
+        "en": "Fruit peel"
+      },
+      "scent": {
+        "de": "Süß, saftig, hell",
+        "en": "Sweet, juicy, bright"
+      },
+      "aliases": [
+        "Wildorange",
+        "Wild orange",
+        "Zitrus · Fruchtschale",
+        "Citrus · Fruit peel",
+        "Citrus sinensis"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "wintergreen",
+      "name": {
+        "de": "Wintergrün",
+        "en": "Wintergreen"
+      },
+      "family": {
+        "de": "Minzig",
+        "en": "Mint"
+      },
+      "botanical": "Gaultheria procumbens",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Süß, minzig, wintergrünartig",
+        "en": "Sweet, minty, wintergreen-like"
+      },
+      "aliases": [
+        "Wintergrün",
+        "Wintergreen",
+        "Methylsalicylat",
+        "Methyl salicylate",
+        "Gaultheria procumbens"
+      ],
+      "features": [
+        {
+          "de": "Methylsalicylat",
+          "en": "Methyl salicylate"
+        }
+      ]
+    },
+    {
+      "id": "ylang-ylang",
+      "name": {
+        "de": "Ylang Ylang",
+        "en": "Ylang Ylang"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Cananga odorata",
+      "part": {
+        "de": "Blüten",
+        "en": "Flowers"
+      },
+      "scent": {
+        "de": "Reich, süß, intensiv blumig",
+        "en": "Rich, sweet, exotic floral"
+      },
+      "aliases": [
+        "Ylang Ylang",
+        "Ylang ylang",
+        "Blumig · Blüten",
+        "Floral · Flowers",
+        "Cananga odorata"
+      ],
+      "features": []
+    },
+    {
+      "id": "cedarwood",
+      "name": {
+        "de": "Zedernholz",
+        "en": "Cedarwood"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Cedrus / Juniperus spp.",
+      "part": {
+        "de": "Holz",
+        "en": "Wood"
+      },
+      "scent": {
+        "de": "Trocken, warm, holzig",
+        "en": "Dry, warm, woody"
+      },
+      "aliases": [
+        "Zedernholz",
+        "Cedarwood",
+        "Holzig · Holz",
+        "Woody · Wood",
+        "Cedrus / Juniperus spp."
+      ],
+      "features": []
+    },
+    {
+      "id": "cinnamon",
+      "name": {
+        "de": "Zimt",
+        "en": "Cinnamon"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Cinnamomum verum",
+      "part": {
+        "de": "Rinde oder Blätter",
+        "en": "Bark or leaves"
+      },
+      "scent": {
+        "de": "Warm, süß, intensiv",
+        "en": "Warm, sweet, intense"
+      },
+      "aliases": [
+        "Zimt",
+        "Cinnamon",
+        "Heißes Öl",
+        "Hot oil",
+        "Cinnamomum verum"
+      ],
+      "features": [
+        {
+          "de": "Heißes Öl",
+          "en": "Hot oil"
+        },
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "cassia",
+      "name": {
+        "de": "Zimtkassie",
+        "en": "Cassia"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Cinnamomum cassia",
+      "part": {
+        "de": "Rinde oder Blätter",
+        "en": "Bark or leaves"
+      },
+      "scent": {
+        "de": "Warm, süß, herb",
+        "en": "Warm, sweet, pungent"
+      },
+      "aliases": [
+        "Zimtkassie",
+        "Cassia",
+        "Heißes Öl",
+        "Hot oil",
+        "Cinnamomum cassia"
+      ],
+      "features": [
+        {
+          "de": "Heißes Öl",
+          "en": "Hot oil"
+        },
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "lemon",
+      "name": {
+        "de": "Zitrone",
+        "en": "Lemon"
+      },
+      "family": {
+        "de": "Zitrus",
+        "en": "Citrus"
+      },
+      "botanical": "Citrus × limon",
+      "part": {
+        "de": "Fruchtschale",
+        "en": "Fruit peel"
+      },
+      "scent": {
+        "de": "Hell, herb, frisch",
+        "en": "Bright, sharp, fresh"
+      },
+      "aliases": [
+        "Zitrone",
+        "Lemon",
+        "Zitrusschale · UV beachten",
+        "Citrus peel · UV caution",
+        "Citrus × limon"
+      ],
+      "features": [
+        {
+          "de": "UV-Hinweise beachten",
+          "en": "Check UV precautions"
+        }
+      ]
+    },
+    {
+      "id": "lemon-eucalyptus",
+      "name": {
+        "de": "Zitroneneukalyptus",
+        "en": "Lemon Eucalyptus"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Corymbia citriodora",
+      "part": {
+        "de": "Blätter",
+        "en": "Leaves"
+      },
+      "scent": {
+        "de": "Zitronig, frisch, grasig",
+        "en": "Lemony, fresh, grassy"
+      },
+      "aliases": [
+        "Zitroneneukalyptus",
+        "Lemon eucalyptus",
+        "Kräuterartig · Blätter",
+        "Herbaceous · Leaves",
+        "Corymbia citriodora"
+      ],
+      "features": []
+    },
+    {
+      "id": "lemongrass",
+      "name": {
+        "de": "Zitronengras",
+        "en": "Lemongrass"
+      },
+      "family": {
+        "de": "Kräuterartig",
+        "en": "Herbaceous"
+      },
+      "botanical": "Cymbopogon spp.",
+      "part": {
+        "de": "Gras",
+        "en": "Grass"
+      },
+      "scent": {
+        "de": "Hell, zitronig, grasig",
+        "en": "Bright, lemony, grassy"
+      },
+      "aliases": [
+        "Zitronengras",
+        "Lemongrass",
+        "Kräuterartig · Gras",
+        "Herbaceous · Grass",
+        "Cymbopogon spp."
+      ],
+      "features": [
+        {
+          "de": "Für die Haut verdünnen",
+          "en": "Dilute for skin use"
+        }
+      ]
+    },
+    {
+      "id": "cypress",
+      "name": {
+        "de": "Zypresse",
+        "en": "Cypress"
+      },
+      "family": {
+        "de": "Holzig",
+        "en": "Woody"
+      },
+      "botanical": "Cupressus sempervirens",
+      "part": {
+        "de": "Nadeln und Zweige",
+        "en": "Needles and twigs"
+      },
+      "scent": {
+        "de": "Trocken, grün, holzig",
+        "en": "Dry, green, woody"
+      },
+      "aliases": [
+        "Zypresse",
+        "Cypress",
+        "Holzig · Nadeln und Zweige",
+        "Woody · Needles and twigs",
+        "Cupressus sempervirens"
+      ],
+      "features": []
+    },
+    {
+      "id": "anise",
+      "name": {
+        "de": "Anis",
+        "en": "Anise"
+      },
+      "family": {
+        "de": "Würzig",
+        "en": "Spice"
+      },
+      "botanical": "Pimpinella anisum",
+      "part": {
+        "de": "Getrocknete reife Früchte",
+        "en": "Dried ripe fruits"
+      },
+      "scent": {
+        "de": "Süß, würzig, lakritzartig",
+        "en": "Sweet, spice-like, liquorice-like"
+      },
+      "aliases": [
+        "Würzig · Getrocknete reife Früchte",
+        "Spice · Dried ripe fruits",
+        "Pimpinella anisum"
+      ],
+      "features": []
+    },
+    {
+      "id": "german-chamomile",
+      "name": {
+        "de": "Deutsche Kamille",
+        "en": "German Chamomile"
+      },
+      "family": {
+        "de": "Blumig",
+        "en": "Floral"
+      },
+      "botanical": "Matricaria chamomilla",
+      "part": {
+        "de": "Blütenköpfchen",
+        "en": "Flower heads"
+      },
+      "scent": {
+        "de": "Krautig, sanft blumig",
+        "en": "Herbal, softly floral"
+      },
+      "aliases": [
+        "Blumig · Blütenköpfchen",
+        "Floral · Flower heads",
+        "Matricaria chamomilla"
+      ],
+      "features": []
+    }
+  ],
+  "health": [
+    {
+      "name": {
+        "de": "ADHS",
+        "en": "ADHD"
+      }
+    },
+    {
+      "name": {
+        "de": "Akne",
+        "en": "Acne"
+      }
+    },
+    {
+      "name": {
+        "de": "Aknenarben",
+        "en": "Acne scars"
+      }
+    },
+    {
+      "name": {
+        "de": "AIDS",
+        "en": "HIV / AIDS"
+      }
+    },
+    {
+      "name": {
+        "de": "Allergien",
+        "en": "Allergies"
+      }
+    },
+    {
+      "name": {
+        "de": "ALS (Amyotrophe Lateralsklerose)",
+        "en": "ALS (amyotrophic lateral sclerosis)"
+      }
+    },
+    {
+      "name": {
+        "de": "Aneurysma",
+        "en": "Aneurysm"
+      }
+    },
+    {
+      "name": {
+        "de": "Altersflecken",
+        "en": "Age spots"
+      }
+    },
+    {
+      "name": {
+        "de": "Anfälle",
+        "en": "Seizures"
+      }
+    },
+    {
+      "name": {
+        "de": "Angeborene Herzkrankheit",
+        "en": "Congenital heart disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Angina",
+        "en": "Angina"
+      }
+    },
+    {
+      "name": {
+        "de": "Anorexie",
+        "en": "Anorexia"
+      }
+    },
+    {
+      "name": {
+        "de": "Aphrodisiakum",
+        "en": "Aphrodisiac"
+      }
+    },
+    {
+      "name": {
+        "de": "Angstzustände",
+        "en": "Anxiety"
+      }
+    },
+    {
+      "name": {
+        "de": "Appetitregulation",
+        "en": "Appetite regulation"
+      }
+    },
+    {
+      "name": {
+        "de": "Arrhythmie",
+        "en": "Arrhythmia"
+      }
+    },
+    {
+      "name": {
+        "de": "Asthma",
+        "en": "Asthma"
+      }
+    },
+    {
+      "name": {
+        "de": "Atherosklerose",
+        "en": "Atherosclerosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Autismus (Autismus-Spektrum)",
+        "en": "Autism (autism spectrum)"
+      }
+    },
+    {
+      "name": {
+        "de": "Atopische Dermatitis",
+        "en": "Atopic dermatitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Ausschlag",
+        "en": "Rash"
+      }
+    },
+    {
+      "name": {
+        "de": "Bakterien",
+        "en": "Bacteria"
+      }
+    },
+    {
+      "name": {
+        "de": "Bandscheibenvorfall",
+        "en": "Herniated disc"
+      }
+    },
+    {
+      "name": {
+        "de": "Bettnässen",
+        "en": "Bedwetting"
+      }
+    },
+    {
+      "name": {
+        "de": "Autoimmunerkrankung",
+        "en": "Autoimmune disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Bienenstich",
+        "en": "Bee sting"
+      }
+    },
+    {
+      "name": {
+        "de": "Autonome Neuropathie (diabetisch)",
+        "en": "Diabetic autonomic neuropathy"
+      }
+    },
+    {
+      "name": {
+        "de": "Bindegewebserkrankung",
+        "en": "Connective tissue disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Blasenentzündung",
+        "en": "Bladder inflammation"
+      }
+    },
+    {
+      "name": {
+        "de": "Bindehautentzündung",
+        "en": "Conjunctivitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Bipolare Störung",
+        "en": "Bipolar disorder"
+      }
+    },
+    {
+      "name": {
+        "de": "Bluthochdruck (Hypertonie)",
+        "en": "High blood pressure (hypertension)"
+      }
+    },
+    {
+      "name": {
+        "de": "Brustentzündung",
+        "en": "Mastitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Bulimie",
+        "en": "Bulimia"
+      }
+    },
+    {
+      "name": {
+        "de": "Broken-Heart-Syndrom",
+        "en": "Broken heart syndrome"
+      }
+    },
+    {
+      "name": {
+        "de": "Candida",
+        "en": "Candida"
+      }
+    },
+    {
+      "name": {
+        "de": "COPD",
+        "en": "COPD"
+      }
+    },
+    {
+      "name": {
+        "de": "Cholesterinprobleme",
+        "en": "Cholesterol concerns"
+      }
+    },
+    {
+      "name": {
+        "de": "Creutzfeldt-Jakob-Krankheit",
+        "en": "Creutzfeldt-Jakob disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Chronische Müdigkeit",
+        "en": "Chronic fatigue"
+      }
+    },
+    {
+      "name": {
+        "de": "Darmgase",
+        "en": "Flatulence / gas"
+      }
+    },
+    {
+      "name": {
+        "de": "Dehnungsstreifen",
+        "en": "Stretch marks"
+      }
+    },
+    {
+      "name": {
+        "de": "Chronische Schmerzen",
+        "en": "Chronic pain"
+      }
+    },
+    {
+      "name": {
+        "de": "Dehydrierung",
+        "en": "Dehydration"
+      }
+    },
+    {
+      "name": {
+        "de": "Demenz",
+        "en": "Dementia"
+      }
+    },
+    {
+      "name": {
+        "de": "Diabetes",
+        "en": "Diabetes"
+      }
+    },
+    {
+      "name": {
+        "de": "Durchfall",
+        "en": "Diarrhea"
+      }
+    },
+    {
+      "name": {
+        "de": "E. coli",
+        "en": "E. coli"
+      }
+    },
+    {
+      "name": {
+        "de": "Eierstockzysten",
+        "en": "Ovarian cysts"
+      }
+    },
+    {
+      "name": {
+        "de": "Einsamkeit",
+        "en": "Loneliness"
+      }
+    },
+    {
+      "name": {
+        "de": "Endometriose",
+        "en": "Endometriosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Enzephalitis",
+        "en": "Encephalitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Emotionales Trauma",
+        "en": "Emotional trauma"
+      }
+    },
+    {
+      "name": {
+        "de": "Epilepsie",
+        "en": "Epilepsy"
+      }
+    },
+    {
+      "name": {
+        "de": "Epstein-Barr",
+        "en": "Epstein-Barr virus"
+      }
+    },
+    {
+      "name": {
+        "de": "Erkältungen",
+        "en": "Common Cold"
+      }
+    },
+    {
+      "name": {
+        "de": "Erschöpfung",
+        "en": "Exhaustion"
+      }
+    },
+    {
+      "name": {
+        "de": "Erektile Dysfunktion",
+        "en": "Erectile dysfunction"
+      }
+    },
+    {
+      "name": {
+        "de": "Falten",
+        "en": "Wrinkles"
+      }
+    },
+    {
+      "name": {
+        "de": "Fettleber",
+        "en": "Fatty liver"
+      }
+    },
+    {
+      "name": {
+        "de": "Fieber",
+        "en": "Fever"
+      }
+    },
+    {
+      "name": {
+        "de": "Fibroide Zysten",
+        "en": "Fibroid cysts"
+      }
+    },
+    {
+      "name": {
+        "de": "Fieberbläschen",
+        "en": "Cold sores"
+      }
+    },
+    {
+      "name": {
+        "de": "Furunkel",
+        "en": "Boils"
+      }
+    },
+    {
+      "name": {
+        "de": "Fußpilz",
+        "en": "Athlete's foot"
+      }
+    },
+    {
+      "name": {
+        "de": "Gehirnerschütterung",
+        "en": "Concussion"
+      }
+    },
+    {
+      "name": {
+        "de": "Gehirnverletzung",
+        "en": "Brain injury"
+      }
+    },
+    {
+      "name": {
+        "de": "Gallenblase/Gallensteine",
+        "en": "Gallbladder / gallstones"
+      }
+    },
+    {
+      "name": {
+        "de": "GERD",
+        "en": "GERD"
+      }
+    },
+    {
+      "name": {
+        "de": "Geschwüre",
+        "en": "Ulcers"
+      }
+    },
+    {
+      "name": {
+        "de": "Giardia",
+        "en": "Giardia"
+      }
+    },
+    {
+      "name": {
+        "de": "Gicht",
+        "en": "Gout"
+      }
+    },
+    {
+      "name": {
+        "de": "Gesichtslähmung (Bell’s Palsy)",
+        "en": "Bell's palsy"
+      }
+    },
+    {
+      "name": {
+        "de": "Gneis",
+        "en": "Cradle cap"
+      }
+    },
+    {
+      "name": {
+        "de": "Grippe",
+        "en": "Influenza"
+      }
+    },
+    {
+      "name": {
+        "de": "Guillain-Barré-Syndrom",
+        "en": "Guillain-Barré syndrome"
+      }
+    },
+    {
+      "name": {
+        "de": "Hämatom",
+        "en": "Hematoma"
+      }
+    },
+    {
+      "name": {
+        "de": "Gürtelrose",
+        "en": "Shingles"
+      }
+    },
+    {
+      "name": {
+        "de": "Hämorrhoiden",
+        "en": "Hemorrhoids"
+      }
+    },
+    {
+      "name": {
+        "de": "Harnwegsinfektionen",
+        "en": "Urinary tract infection"
+      }
+    },
+    {
+      "name": {
+        "de": "Hashimoto-Krankheit",
+        "en": "Hashimoto disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Herzkrankheit",
+        "en": "Heart disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Hepatitis",
+        "en": "Hepatitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Heuschnupfen",
+        "en": "Hay fever"
+      }
+    },
+    {
+      "name": {
+        "de": "Hitzewallungen",
+        "en": "Hot flashes"
+      }
+    },
+    {
+      "name": {
+        "de": "Hitzschlag",
+        "en": "Heat stroke"
+      }
+    },
+    {
+      "name": {
+        "de": "Hyperaktivität",
+        "en": "Hyperactivity"
+      }
+    },
+    {
+      "name": {
+        "de": "Hodgkin-Lymphom",
+        "en": "Hodgkin lymphoma"
+      }
+    },
+    {
+      "name": {
+        "de": "Niedriger Blutzucker (Hypoglykämie)",
+        "en": "Low blood sugar (hypoglycaemia)"
+      }
+    },
+    {
+      "name": {
+        "de": "Hypophysenvorderlappeninsuffizienz",
+        "en": "Pituitary insufficiency"
+      }
+    },
+    {
+      "name": {
+        "de": "Hypothyreose",
+        "en": "Hypothyroidism"
+      }
+    },
+    {
+      "name": {
+        "de": "Infektionen",
+        "en": "Infections"
+      }
+    },
+    {
+      "name": {
+        "de": "Keloid",
+        "en": "Keloid"
+      }
+    },
+    {
+      "name": {
+        "de": "Knochenbruch",
+        "en": "Bone fracture"
+      }
+    },
+    {
+      "name": {
+        "de": "Knochenkrebs",
+        "en": "Bone cancer"
+      }
+    },
+    {
+      "name": {
+        "de": "Knochenunterstützung",
+        "en": "Bone health"
+      }
+    },
+    {
+      "name": {
+        "de": "Knochenvorsprünge",
+        "en": "Bone spurs"
+      }
+    },
+    {
+      "name": {
+        "de": "Kopfschmerzen/Migräne",
+        "en": "Headache / migraine"
+      }
+    },
+    {
+      "name": {
+        "de": "Koliken",
+        "en": "Colic"
+      }
+    },
+    {
+      "name": {
+        "de": "Koronare Herzkrankheit",
+        "en": "Coronary heart disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Körperschmerzen",
+        "en": "Body aches"
+      }
+    },
+    {
+      "name": {
+        "de": "Krampfadern",
+        "en": "Varicose veins"
+      }
+    },
+    {
+      "name": {
+        "de": "Krämpfe",
+        "en": "Cramps"
+      }
+    },
+    {
+      "name": {
+        "de": "Lebererkrankung",
+        "en": "Liver disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Krupp",
+        "en": "Croup"
+      }
+    },
+    {
+      "name": {
+        "de": "Leukämie",
+        "en": "Leukemia"
+      }
+    },
+    {
+      "name": {
+        "de": "Lungenkrebs",
+        "en": "Lung cancer"
+      }
+    },
+    {
+      "name": {
+        "de": "Lupus",
+        "en": "Lupus"
+      }
+    },
+    {
+      "name": {
+        "de": "Lungenembolie",
+        "en": "Pulmonary embolism"
+      }
+    },
+    {
+      "name": {
+        "de": "Magenschmerzen",
+        "en": "Abdominal pain"
+      }
+    },
+    {
+      "name": {
+        "de": "Makuladegeneration",
+        "en": "Macular degeneration"
+      }
+    },
+    {
+      "name": {
+        "de": "Melanom",
+        "en": "Melanoma"
+      }
+    },
+    {
+      "name": {
+        "de": "Meningitis",
+        "en": "Meningitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Missbrauch/Missbrauchstrauma",
+        "en": "Abuse-related trauma"
+      }
+    },
+    {
+      "name": {
+        "de": "Mononukleose",
+        "en": "Mononucleosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Morbus Addison",
+        "en": "Addison disease"
+      }
+    },
+    {
+      "name": {
+        "de": "MRSA",
+        "en": "MRSA"
+      }
+    },
+    {
+      "name": {
+        "de": "Morbus Basedow",
+        "en": "Graves disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Mukoviszidose",
+        "en": "Cystic fibrosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Morbus Crohn",
+        "en": "Crohn disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Multiple Sklerose",
+        "en": "Multiple sclerosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Mundgeruch",
+        "en": "Bad breath"
+      }
+    },
+    {
+      "name": {
+        "de": "Nahrungsmittelallergie",
+        "en": "Food allergy"
+      }
+    },
+    {
+      "name": {
+        "de": "Neuralgie/Neuritis",
+        "en": "Neuralgia / neuritis"
+      }
+    },
+    {
+      "name": {
+        "de": "Narbengewebe/Narbenbildung",
+        "en": "Scars / scar tissue"
+      }
+    },
+    {
+      "name": {
+        "de": "Neuropathie",
+        "en": "Neuropathy"
+      }
+    },
+    {
+      "name": {
+        "de": "Nebenhöhlenentzündung/Sinusitis",
+        "en": "Sinusitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Niedriger Blutdruck",
+        "en": "Low blood pressure"
+      }
+    },
+    {
+      "name": {
+        "de": "Nierensteine",
+        "en": "Kidney stones"
+      }
+    },
+    {
+      "name": {
+        "de": "Nierenerkrankung",
+        "en": "Kidney disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Nierenversagen",
+        "en": "Kidney failure"
+      }
+    },
+    {
+      "name": {
+        "de": "Ödeme",
+        "en": "Edema"
+      }
+    },
+    {
+      "name": {
+        "de": "Ohrenschmerzen/Ohrinfektionen",
+        "en": "Earache / ear infection"
+      }
+    },
+    {
+      "name": {
+        "de": "Pankreatitis",
+        "en": "Pancreatitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Osteomyelitis/Osteoarthritis/Osteopenie/Osteoporose",
+        "en": "Bone and joint conditions"
+      }
+    },
+    {
+      "name": {
+        "de": "Parasiten",
+        "en": "Parasites"
+      }
+    },
+    {
+      "name": {
+        "de": "Parkinson-Krankheit",
+        "en": "Parkinson disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Pilz",
+        "en": "Fungus"
+      }
+    },
+    {
+      "name": {
+        "de": "Posttraumatische Belastungsstörung (PTBS)",
+        "en": "Post-traumatic stress disorder"
+      }
+    },
+    {
+      "name": {
+        "de": "Pilzinfektion",
+        "en": "Fungal infection"
+      }
+    },
+    {
+      "name": {
+        "de": "Prellungen",
+        "en": "Bruises"
+      }
+    },
+    {
+      "name": {
+        "de": "Plantarfasziitis",
+        "en": "Plantar fasciitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Prostata",
+        "en": "Prostate health"
+      }
+    },
+    {
+      "name": {
+        "de": "Psoriasis",
+        "en": "Psoriasis"
+      }
+    },
+    {
+      "name": {
+        "de": "Reizdarmsyndrom (IBS)",
+        "en": "Irritable Bowel Syndrome"
+      }
+    },
+    {
+      "name": {
+        "de": "Raynaud-Krankheit",
+        "en": "Raynaud disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Restless-Legs-Syndrom",
+        "en": "Restless legs syndrome"
+      }
+    },
+    {
+      "name": {
+        "de": "Rheumatoide Arthritis",
+        "en": "Rheumatoid arthritis"
+      }
+    },
+    {
+      "name": {
+        "de": "Rhinitis",
+        "en": "Rhinitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Ringelflechte",
+        "en": "Ringworm"
+      }
+    },
+    {
+      "name": {
+        "de": "Sarkom",
+        "en": "Sarcoma"
+      }
+    },
+    {
+      "name": {
+        "de": "Säurereflux / Sodbrennen",
+        "en": "Acid reflux / heartburn"
+      }
+    },
+    {
+      "name": {
+        "de": "Schlaflosigkeit",
+        "en": "Insomnia"
+      }
+    },
+    {
+      "name": {
+        "de": "Schleimbeutelentzündung",
+        "en": "Bursitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Schlaganfall",
+        "en": "Stroke"
+      }
+    },
+    {
+      "name": {
+        "de": "Schmerzen",
+        "en": "Pain"
+      }
+    },
+    {
+      "name": {
+        "de": "Schleim",
+        "en": "Mucus"
+      }
+    },
+    {
+      "name": {
+        "de": "Schnarchen",
+        "en": "Snoring"
+      }
+    },
+    {
+      "name": {
+        "de": "Schnitte",
+        "en": "Cuts"
+      }
+    },
+    {
+      "name": {
+        "de": "Schuppen",
+        "en": "Dandruff"
+      }
+    },
+    {
+      "name": {
+        "de": "Selbstzweifel/Selbsthass",
+        "en": "Self-doubt / self-hatred"
+      }
+    },
+    {
+      "name": {
+        "de": "Schwermetallvergiftung",
+        "en": "Heavy metal poisoning"
+      }
+    },
+    {
+      "name": {
+        "de": "Schwindel",
+        "en": "Dizziness"
+      }
+    },
+    {
+      "name": {
+        "de": "Sklerodermie",
+        "en": "Scleroderma"
+      }
+    },
+    {
+      "name": {
+        "de": "Skoliose",
+        "en": "Scoliosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Sonnenbrand",
+        "en": "Sunburn"
+      }
+    },
+    {
+      "name": {
+        "de": "Spannung",
+        "en": "Tension"
+      }
+    },
+    {
+      "name": {
+        "de": "Sucht (Substanz)",
+        "en": "Substance use / addiction"
+      }
+    },
+    {
+      "name": {
+        "de": "Staphylokokkeninfektion",
+        "en": "Staphylococcal infection"
+      }
+    },
+    {
+      "name": {
+        "de": "Streptokokken",
+        "en": "Streptococcal infection"
+      }
+    },
+    {
+      "name": {
+        "de": "Thrombose",
+        "en": "Thrombosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Tinnitus",
+        "en": "Tinnitus"
+      }
+    },
+    {
+      "name": {
+        "de": "Stimmungsschwankungen",
+        "en": "Mood swings"
+      }
+    },
+    {
+      "name": {
+        "de": "Trauer",
+        "en": "Grief"
+      }
+    },
+    {
+      "name": {
+        "de": "Tuberkulose",
+        "en": "Tuberculosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Unfruchtbarkeit",
+        "en": "Infertility"
+      }
+    },
+    {
+      "name": {
+        "de": "Tumor",
+        "en": "Tumor"
+      }
+    },
+    {
+      "name": {
+        "de": "Vaginitis",
+        "en": "Vaginitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Venenentzündung",
+        "en": "Phlebitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Verachtung",
+        "en": "Contempt"
+      }
+    },
+    {
+      "name": {
+        "de": "Verstopfung",
+        "en": "Constipation"
+      }
+    },
+    {
+      "name": {
+        "de": "Verbrennungen",
+        "en": "Burns"
+      }
+    },
+    {
+      "name": {
+        "de": "Verdauungsprobleme/Divertikulitis",
+        "en": "Digestive problems / diverticulitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Virusinfektionen/Virale Meningitis",
+        "en": "Viral infection / viral meningitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Vogelgrippe",
+        "en": "Avian influenza"
+      }
+    },
+    {
+      "name": {
+        "de": "Wachsamkeit",
+        "en": "Alertness"
+      }
+    },
+    {
+      "name": {
+        "de": "Warzen",
+        "en": "Warts"
+      }
+    },
+    {
+      "name": {
+        "de": "Wechseljahre",
+        "en": "Menopause"
+      }
+    },
+    {
+      "name": {
+        "de": "Zahnfleischentzündung",
+        "en": "Gingivitis"
+      }
+    },
+    {
+      "name": {
+        "de": "Windeldermatitis",
+        "en": "Diaper rash"
+      }
+    },
+    {
+      "name": {
+        "de": "Windpocken",
+        "en": "Chickenpox"
+      }
+    },
+    {
+      "name": {
+        "de": "Zellreparatur",
+        "en": "Cell repair"
+      }
+    },
+    {
+      "name": {
+        "de": "Zirrhose",
+        "en": "Cirrhosis"
+      }
+    },
+    {
+      "name": {
+        "de": "Zöliakie",
+        "en": "Celiac disease"
+      }
+    },
+    {
+      "name": {
+        "de": "Zentrales Nervensystem-Stimulans",
+        "en": "Central nervous system stimulation"
+      }
+    },
+    {
+      "name": {
+        "de": "Zerebralparese",
+        "en": "Cerebral palsy"
+      }
+    },
+    {
+      "name": {
+        "de": "Zysten",
+        "en": "Cysts"
+      }
+    }
+  ]
+}

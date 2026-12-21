@@ -10,12 +10,13 @@ interface Props {
 }
 
 const { locale = 'de', currentPath } = Astro.props;
-const navigation = locale === 'de' ? groupedMainNavigation : groupedEnglishMainNavigation;
+const fullNav = locale === 'de' ? groupedMainNavigation : groupedEnglishMainNavigation;
 const menuLabel = locale === 'de' ? 'Menü' : 'Menu';
 const navigationLabel = locale === 'de' ? 'Mobile Navigation' : 'Mobile navigation';
 const consultationHref = locale === 'de' ? '/de/kontakt/' : '/en/contact/';
 const consultationLabel = locale === 'de' ? 'Beratung anfragen' : 'Request a Consultation';
 const whatsappLabel = locale === 'de' ? 'WhatsApp starten' : 'Message Me on WhatsApp';
+const navigation = fullNav;
 const homeHref = locale === 'de' ? '/de/' : '/en/';
 const brandLabel = locale === 'de' ? 'Zur Startseite von Kyle Oils' : 'Go to the Kyle Oils homepage';
 const closeLabel = locale === 'de' ? 'Menü schließen' : 'Close menu';
@@ -46,8 +47,8 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
       ) : <li><a href={item.href} aria-current={isCurrentPage(item.href) ? 'page' : undefined}>{item.label}</a></li>)}
     </ul>
     <div class="menu-language"><LanguageSwitcher {locale} {currentPath} /></div>
-    <a class="menu-cta" href={consultationHref}>{consultationLabel}</a>
-    <a class="menu-quick-action" href={contactLinks.whatsapp.href}>{whatsappLabel}</a>
+    {<a class="menu-cta" href={consultationHref}>{consultationLabel}</a>}
+    {<a class="menu-quick-action" href={contactLinks.whatsapp.href}>{whatsappLabel}</a>}
   </nav>
 </details>
 
@@ -88,7 +89,7 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
   .menu-group li a { min-height: 44px; color: var(--color-text-secondary); }
   .menu-group__item--secondary { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid rgb(216 199 173 / 55%); }
   .menu-language { display: flex; margin: 0 0 var(--space-20); padding: var(--space-12) 0; border-top: 1px solid var(--color-sand); border-bottom: 1px solid var(--color-sand); }
-  .menu-cta { display: flex; min-height: 48px; align-items: center; justify-content: center; padding: var(--space-12) var(--space-16); border-radius: var(--radius-button); background: var(--color-deep-forest); color: var(--color-warm-white); font-weight: var(--font-weight-semibold); text-decoration: none; }
+  .menu-cta { display: flex; min-height: 48px; align-items: center; justify-content: center; padding: var(--space-12) var(--space-16); border-radius: var(--radius-button); background: var(--color-action-green); color: var(--color-warm-white); font-weight: var(--font-weight-semibold); text-decoration: none; }
   .menu-quick-action { display: flex; min-height: 48px; align-items: center; justify-content: center; margin-top: var(--space-12); padding: var(--space-12) var(--space-16); border: 1px solid var(--color-deep-forest); border-radius: var(--radius-button); color: var(--color-deep-forest); font-weight: var(--font-weight-semibold); text-decoration: none; }
   @media (min-width: 1180px) { .mobile-menu { display: none; } }
 
@@ -196,8 +197,8 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
     font-weight:700;
     transition:background .2s ease,border-color .2s ease;
   }
-  .menu-cta {background:#263d32;}
-  .menu-cta:hover {background:#365a43;}
+  .menu-cta {background:var(--color-action-green);}
+  .menu-cta:hover {background:var(--color-action-hover);}
   .menu-quick-action {border-color:#9daf9b;color:#263d32;}
   .menu-quick-action:hover {background:#ebf1e6;border-color:#6e9975;}
   @media (prefers-reduced-motion:reduce) {

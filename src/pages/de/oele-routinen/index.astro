@@ -13,12 +13,12 @@ const applicationMethods = [
 ];
 
 const intentPaths = [
-  { title: 'Stressige Tage & kleine Pausen', copy: 'Duftanker und kleine Pausen für Tage, die viel von dir fordern.', href: '/de/wissen/produkte-systeme/adaptiv-stressiger-alltag-duftanker/' },
-  { title: 'Abend & Schlafroutine', copy: 'Eine angenehme Abendumgebung und bewusste Rituale rund um die Schlafenszeit.', href: '/de/wissen/produkte-systeme/serenity-abend-schlafroutine-sicher-einordnen/' },
-  { title: 'Bewegung, Massage & Körperpflege', copy: 'Pflege, Massage und Routinen nach aktiven Tagen.', href: '/de/wissen/produkte-systeme/deep-blue-bewegung-massage-koerperkomfort/' },
-  { title: 'Mahlzeiten, Reisen & Routinen', copy: 'Produkt- und Routinewissen rund um Mahlzeiten, Reisen und bewusste Gewohnheiten.', href: '/de/wissen/produkte-systeme/zengest-bauchgefuehl-essensalltag/' },
-  { title: 'Familie & sichere Anwendung', copy: 'Sicherheitswissen für Haushalte, in denen Menge, Raumgröße und Rücksicht wichtig sind.', href: '/de/wissen/sicher-anwenden/' },
-  { title: 'Zuhause & Routinen', copy: 'Raumduft, Haushalt und kleine Gewohnheiten, die zu deinem Zuhause passen.', href: '/de/wissen/alltag/' },
+  { title: 'Stressige Tage & kleine Pausen', copy: 'Duftanker und kleine Pausen für Tage, die viel von dir fordern.', id: 'pause', href: '/de/kontakt/', action: 'Mit Kyle besprechen' },
+  { title: 'Abend & Schlafroutine', copy: 'Eine angenehme Abendumgebung und bewusste Rituale rund um die Schlafenszeit.', id: 'abend', href: '/de/kontakt/', action: 'Mit Kyle besprechen' },
+  { title: 'Bewegung, Massage & Körperpflege', copy: 'Pflege, Massage und Routinen nach aktiven Tagen.', id: 'bewegung', href: '/de/kontakt/', action: 'Mit Kyle besprechen' },
+  { title: 'Mahlzeiten, Reisen & Routinen', copy: 'Produkt- und Routinewissen rund um Mahlzeiten, Reisen und bewusste Gewohnheiten.', id: 'reisen', href: '/de/kontakt/', action: 'Mit Kyle besprechen' },
+  { title: 'Familie & sichere Anwendung', copy: 'Sicherheitswissen für Haushalte, in denen Menge, Raumgröße und Rücksicht wichtig sind.', id: 'familie', href: '/de/faq/#faq-sicherheit', action: 'Sicherheit ansehen' },
+  { title: 'Zuhause & Routinen', copy: 'Raumduft, Haushalt und kleine Gewohnheiten, die zu deinem Zuhause passen.', id: 'zuhause', href: '/de/kontakt/', action: 'Mit Kyle besprechen' },
 ];
 ---
 
@@ -60,11 +60,11 @@ const intentPaths = [
       </header>
       <div class="oils-interests__grid" data-consultation-cards>
         {intentPaths.map((path, index) => (
-          <a class="oils-interest-card" href={path.href} data-consultation-card>
+          <a class="oils-interest-card" id={path.id} href={path.href} data-consultation-card>
             <span class="oils-card-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
             <h3>{path.title}</h3>
             <p>{path.copy}</p>
-            <span class="oils-interest-card__more">Thema entdecken <span aria-hidden="true">↗</span></span>
+            <span class="oils-interest-card__more">{path.action} <span aria-hidden="true">↗</span></span>
           </a>
         ))}
       </div>
@@ -101,12 +101,12 @@ const intentPaths = [
       <div>
         <p class="eyebrow">IN DEINEM TEMPO WEITERLERNEN</p>
         <h2 id="oils-learning-title">Neugierig auf das Warum dahinter?</h2>
-        <p>Im Knowledge Hub findest du verständliche Ölprofile, Hinweise zur sicheren Anwendung und einfache Routinen. Lies nach, vergleiche in Ruhe und entscheide erst dann, was du ausprobieren möchtest.</p>
+        <p>Im Wissensbereich findest du Pflanzenprofile, Duftfamilien und Grundlagen zur Anwendung. Entdecke die Öle in Ruhe und sprich mich an, wenn du eine passende Alltagsroutine suchst.</p>
         <p class="oils-learning__note">Wissen zuerst. Die Produkte folgen, wenn sie zu dir passen.</p>
       </div>
       <div class="oils-learning__actions">
-        <a class="oils-learning__primary" href="/de/wissen/">Zum Knowledge Hub</a>
-        <a class="oils-learning__secondary" href="/de/wissen/sicher-anwenden/">Sichere Anwendung <span aria-hidden="true">↗</span></a>
+        <a class="oils-learning__primary" href="/de/wissen/">Wissen entdecken</a>
+        <a class="oils-learning__secondary" href="/de/wissen/#grundlagen">Sichere Anwendung <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>

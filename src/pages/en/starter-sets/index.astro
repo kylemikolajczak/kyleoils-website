@@ -173,9 +173,18 @@ const starterSets = [
 ];
 
 const decisionGuides = [
-  { title: 'Which doTERRA Starter Kit Fits Me?', href: '/en/knowledge/products-systems/which-doterra-starter-kit-fits-me/' },
-  { title: 'How the doTERRA LRP Loyalty Program Works', href: '/en/knowledge/products-systems/lrp-loyalty-program-explained-calmly/' },
-  { title: 'doTERRA Customer Account Explained Simply', href: '/en/knowledge/products-systems/doterra-customer-account-explained-simply/' },
+  {
+    "title": "Which starter kit fits me?",
+    "href": "#starter-decision"
+  },
+  {
+    "title": "Monthly orders and the loyalty programme",
+    "href": "/en/faq/#general-questions-ordering-button-6"
+  },
+  {
+    "title": "Understand doTERRA customer accounts",
+    "href": "/en/understanding-doterra/#dt-account-title"
+  }
 ];
 
 const decisionOptions = [
@@ -212,7 +221,7 @@ const decisionOptions = [
       />
     </div>
   </section>
-  <section class="section starter-decision">
+  <section class="section starter-decision" id="starter-decision">
     <div class="container starter-main-container">
       <header class="starter-section-heading" data-reveal><p class="eyebrow">FIND YOUR STARTING POINT</p><h2>Which kit fits your everyday life?</h2><p>Which of these four statements sounds most like you? Explore the matching option.</p></header>
       <div class="starter-decision__grid" data-consultation-cards>
@@ -255,7 +264,7 @@ const decisionOptions = [
     <div class="container starter-main-container">
       <header class="starter-section-heading" data-reveal><p class="eyebrow">UNDERSTAND BEFORE YOU BUY</p><h2>Get ready for your first order.</h2><p>Three short guides explain kit choices, customer accounts and the Loyalty Rewards Program.</p></header>
       <div class="starter-guides__grid" data-consultation-cards>{decisionGuides.map((guide,index)=><a href={guide.href} class="starter-guides__card" data-consultation-card>
-        <span class="starter-card-index">{String(index+1).padStart(2,"0")}</span><h3>{guide.title}</h3><span class="starter-card-more">Read guide ↗</span>
+        <span class="starter-card-index">{String(index+1).padStart(2,"0")}</span><h3>{guide.title}</h3><span class="starter-card-more">Explore ↗</span>
       </a>)}</div>
     </div>
   </section>

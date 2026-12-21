@@ -99,7 +99,7 @@
 }
 .page-shell:has(> .legal-hero) .legal-index__links a:hover,
 .page-shell:has(> .legal-hero) .legal-index__links a:focus-visible {
-  color:#faf7f1;background:#263d32;border-color:#263d32;
+  color:#faf7f1;background:var(--color-action-hover);border-color:var(--color-action-hover);
   text-decoration:none;
 }
 .page-shell:has(> .legal-hero) > .section {

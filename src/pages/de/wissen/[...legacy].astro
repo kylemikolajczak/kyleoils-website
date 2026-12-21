@@ -1,0 +1,5 @@
+---
+import legacy from '../../../data/legacyKnowledge-de.json';
+export function getStaticPaths(){ return import.meta.env.MODE === 'offline' ? legacy.map(([path,to])=>({params:{legacy:path},props:{to}})) : []; }
+return Astro.redirect(Astro.props.to,301);
+---

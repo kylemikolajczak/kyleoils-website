@@ -1,6 +1,4 @@
 export type Locale = 'de' | 'en';
-import { knowledgeRoutePairs } from './knowledge';
-import { knowledgeArticleRoutePairs } from './knowledgeArticles';
 
 export const routePairs = [
   { de: '/de/', en: '/en/' },
@@ -18,8 +16,7 @@ export const routePairs = [
   { de: '/de/business-moeglichkeit/', en: '/en/business-opportunity/' },
   { de: '/de/impressum/', en: '/en/legal-notice/' },
   { de: '/de/datenschutz/', en: '/en/privacy-policy/' },
-  ...knowledgeRoutePairs,
-  ...knowledgeArticleRoutePairs,
+  { de: '/de/wissen/', en: '/en/knowledge/' },
 ] as const;
 
 const normalizePath = (path: string) => {

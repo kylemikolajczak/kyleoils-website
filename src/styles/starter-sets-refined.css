@@ -87,14 +87,14 @@
 }
 .page-shell:has(> .starter-sets-hero) .starter-button:hover { transform: translateY(-2px); }
 .page-shell:has(> .starter-sets-hero) .starter-button--primary {
-  background: var(--ss-forest);
+  background: var(--color-action-green);
   color: #faf7f1;
-  border: 1px solid var(--ss-forest);
+  border: 1px solid var(--color-action-green);
 }
 .page-shell:has(> .starter-sets-hero) .starter-button--primary:hover {
-  background: #365442;
+  background: var(--color-action-hover);
   box-shadow: 0 9px 22px rgba(35,62,48,.15);
-}
+ border-color:var(--color-action-hover);}
 .page-shell:has(> .starter-sets-hero) .starter-button--secondary {
   color: var(--ss-forest);
   background: #faf7f1;
@@ -403,7 +403,7 @@
   gap:clamp(1.4rem,3.2vw,3rem);
   padding:clamp(1.8rem,3.3vw,2.65rem);
   border-radius:27px;
-  box-shadow:0 18px 38px rgba(38,61,50,.12);
+  box-shadow:var(--shadow-card);
 }
 .page-shell:has(> .starter-sets-hero) > .cta-section .cta-section__inner h2 {
   font-family:Georgia,"Times New Roman",serif;
@@ -411,11 +411,10 @@
   font-weight:500;
   line-height:1.15;
   letter-spacing:-.023em;
-  color:#faf7f1;
   margin:0 0 .8rem;
 }
 .page-shell:has(> .starter-sets-hero) > .cta-section .cta-section__copy {
-  color:#ecefe8;line-height:1.6;font-size:.94rem;
+  line-height:1.6;font-size:.94rem;
 }
 .page-shell:has(> .starter-sets-hero) > .cta-section .cta-group {
   display:flex;flex-direction:column;align-items:stretch;gap:.8rem;min-width:0;

@@ -14,10 +14,14 @@ interface Props {
   description?: string;
   lang?: Locale;
   robots?: string;
+  neutral?: boolean;
   breadcrumbs?: BreadcrumbItem[];
+  pageType?: "WebPage" | "CollectionPage" | "FAQPage";
+  mainEntity?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description, lang = 'de', robots, breadcrumbs } = Astro.props;
+const { title, description, lang = 'de', robots, breadcrumbs, pageType = 'WebPage', mainEntity } = Astro.props;
+const offline = import.meta.env.MODE === 'offline' || import.meta.env.DEV;
 const currentPath = Astro.url.pathname;
 const languagePaths = getLanguagePaths(currentPath);
 const baseUrl = Astro.site ?? Astro.url.origin;
@@ -60,7 +64,6 @@ const structuredData = {
       name: 'Kyle Daniel Mikolajczak',
       jobTitle: 'doTERRA Wellness Advocate',
       url: siteUrl,
-      logo: `${siteUrl}/favicon-32x32.png`,
       image: `${siteUrl}/assets/images/about/kyle-about-hero.jpg`,
       description:
         'Persönliche Beratung zu ätherischen Ölen, natürlichen Routinen und doTERRA-Produkten.',
@@ -72,6 +75,17 @@ const structuredData = {
       url: siteUrl,
       logo: `${siteUrl}/favicon-32x32.png`,
     },
+    {
+      '@type': pageType,
+      '@id': canonicalUrl.href + '#webpage',
+      url: canonicalUrl.href,
+      name: title,
+      description,
+      inLanguage: lang,
+      isPartOf: { '@id': siteUrl + '/#website' },
+      publisher: { '@id': organizationId },
+      ...(mainEntity ? { mainEntity } : {}),
+    },
     ...(breadcrumbData ? [breadcrumbData] : []),
   ],
 };
@@ -81,6 +95,7 @@ const structuredData = {
 <html lang={lang}>
   <head>
     <meta charset="UTF-8" />
+    {offline ? <meta name="robots" content="noindex,nofollow" /> : robots && <meta name="robots" content={robots} />}
     <meta name="viewport" content="width=device-width" />
     <meta name="p:domain_verify" content="35e6a82d3fa103d880c6364cbd95ba9e" />
     <style set:html={tokensCss} />
@@ -94,7 +109,7 @@ const structuredData = {
     <link rel="manifest" href="/site.webmanifest" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    {robots && <meta name="robots" content={robots} />}
+
     <link rel="canonical" href={canonicalUrl} />
     {germanUrl && <link rel="alternate" hreflang="de" href={germanUrl} />}
     {englishUrl && <link rel="alternate" hreflang="en" href={englishUrl} />}
@@ -122,7 +137,7 @@ const structuredData = {
     <SiteHeader locale={lang} {currentPath} />
     <main id="main-content"><slot /></main>
     <SiteFooter locale={lang} />
-    <AnalyticsConsent locale={lang} />
+    {!offline && <AnalyticsConsent locale={lang} />}
     <GlobalCursor />
     <script is:inline>
       (() => {

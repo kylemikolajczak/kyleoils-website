@@ -256,14 +256,13 @@
   gap: clamp(1.4rem, 3.4vw, 3.3rem);
   padding: clamp(1.8rem, 3.3vw, 2.7rem);
   border-radius: 27px;
-  box-shadow: 0 18px 38px rgba(38, 61, 50, .12);
+  box-shadow:var(--shadow-card);
 }
 .page-shell:has(> .about-path) > .cta-section .cta-section__inner h2 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.7rem, 2.3vw, 2.35rem);
   font-weight: 500;
   letter-spacing: -.023em;
-  color: #faf7f1;
   line-height: 1.15;
   margin: 0 0 .8rem;
 }
@@ -284,17 +283,8 @@
   justify-content: center;
   text-align: center;
 }
-.page-shell:has(> .about-path) > .cta-section .cta-group .button--secondary {
-  color: #faf7f1;
-  background: transparent;
-  border-color: rgba(250, 247, 241, .71);
-}
-.page-shell:has(> .about-path) > .cta-section .cta-group .button--secondary:hover,
-.page-shell:has(> .about-path) > .cta-section .cta-group .button--secondary:focus-visible {
-  color: #263d32;
-  background: #f5eee5;
-  border-color: #f5eee5;
-}
+
+
 .page-shell:has(> .about-path) > .compliance-section {
   padding: 0 0 clamp(2rem, 4vw, 4rem);
 }

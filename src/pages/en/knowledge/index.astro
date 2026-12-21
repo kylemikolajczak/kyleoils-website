@@ -1,19 +1,9 @@
 ---
-import KnowledgeLandingTemplate from '../../../components/knowledge/KnowledgeLandingTemplate.astro';
-import { knowledgeLanding, knowledgeWorlds } from '../../../data/knowledge';
-import { englishKnowledgeArticles } from '../../../data/knowledgeArticles';
 import PageLayout from '../../../layouts/PageLayout.astro';
-
-const recommendedStartArticleIds = ['KO-W07-001', 'KO-W07-002', 'KO-W07-003', 'KO-W07-005'];
-const featuredArticleIds = ['KO-W07-001', 'KO-W07-002', 'KO-W07-003', 'KO-W07-005', 'KO-W08-001', 'KO-W09-001'];
-const getArticlesById = (ids: string[]) => ids.flatMap((id) => {
-  const article = englishKnowledgeArticles.find((item) => item.id === id);
-  return article ? [article] : [];
-});
-const recommendedStartArticles = getArticlesById(recommendedStartArticleIds);
-const featuredArticles = getArticlesById(featuredArticleIds);
+import SimpleKnowledge from '../../../components/knowledge/SimpleKnowledge.astro';
+import data from '../../../data/simpleKnowledge.json';
+const locale = 'en';
+const oils = [...data.oils].sort((a,b)=>a.name[locale].localeCompare(b.name[locale],locale));
+const mainEntity = { '@type': 'ItemList', name: locale === 'de' ? 'Ölelexikon' : 'Oil Library', numberOfItems: oils.length, itemListElement: oils.map((o,i)=>({ '@type':'ListItem', position:i+1, name:o.name[locale], url:new URL('#oil-'+o.id,new URL(Astro.url.pathname,Astro.site)).href })) };
 ---
-
-<PageLayout lang="en" title="Essential Oils Explained | Knowledge & Safe Use | Kyle Oils" description="Explore essential-oil basics, safe use, the Oil Library, routines and product choice in one clear Knowledge Hub.">
-  <KnowledgeLandingTemplate locale="en" title={knowledgeLanding.title.en} description={knowledgeLanding.description.en} worlds={knowledgeWorlds} recommendedStartArticles={recommendedStartArticles} searchArticles={englishKnowledgeArticles} {featuredArticles} startHereCard={{ title: 'New to doTERRA?', description: 'You do not have to understand everything immediately, know every oil or have the perfect routine right away.', href: '/en/start-here/', label: 'Explore Start Here' }} />
-</PageLayout>
+<PageLayout lang="en" title="Essential Oils: Oil Library & Basics | Kyle Oils" description="Explore 65 essential oils, botanical names, fragrance families and application basics. Browse health topics A–Z and find personal guidance." pageType="CollectionPage" {mainEntity}><SimpleKnowledge locale={locale} /></PageLayout>

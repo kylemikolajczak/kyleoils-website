@@ -87,11 +87,11 @@ const stories: Record<string, EssenceStory> = {
   },
   '/de/wissen/': {
     words: ['ORIENTIEREN', 'SUCHEN', 'VERSTEHEN', 'VERTIEFEN', 'ANWENDEN'],
-    anchors: ['.knowledge-hero', '.knowledge-start-here', '.world-grid', '.knowledge-search', '.knowledge-cta'],
+    anchors: ['.knowledge-hero', '#grundlagen', '#oel-lexikon', '#gesundheit', '.cta-section'],
   },
   '/en/knowledge/': {
     words: ['ORIENT', 'SEARCH', 'UNDERSTAND', 'EXPLORE', 'APPLY'],
-    anchors: ['.knowledge-hero', '.knowledge-start-here', '.world-grid', '.knowledge-search', '.knowledge-cta'],
+    anchors: ['.knowledge-hero', '#grundlagen', '#oel-lexikon', '#gesundheit', '.cta-section'],
   },
   '/de/workshops/': {
     words: ['ENTDECKEN', 'VERSTEHEN', 'ERLEBEN', 'KLÄREN'],

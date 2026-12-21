@@ -1,21 +1,9 @@
 ---
-import KnowledgeLandingTemplate from '../../../components/knowledge/KnowledgeLandingTemplate.astro';
-import { knowledgeLanding, knowledgeWorlds } from '../../../data/knowledge';
-import { knowledgeArticles } from '../../../data/knowledgeArticles';
 import PageLayout from '../../../layouts/PageLayout.astro';
-
-const recommendedStartArticleIds = ['KO-W02-001', 'KO-W02-002', 'KO-W02-003', 'KO-W02-005'];
-const recommendedStartArticles = recommendedStartArticleIds.flatMap((id) => {
-  const article = knowledgeArticles.find((item) => item.id === id);
-  return article ? [article] : [];
-});
-const featuredArticleIds = ['KO-W02-001', 'KO-W02-002', 'KO-W02-003', 'KO-W02-005', 'KO-W03-001', 'KO-W04-001'];
-const featuredArticles = featuredArticleIds.flatMap((id) => {
-  const article = knowledgeArticles.find((item) => item.id === id);
-  return article ? [article] : [];
-});
+import SimpleKnowledge from '../../../components/knowledge/SimpleKnowledge.astro';
+import data from '../../../data/simpleKnowledge.json';
+const locale = 'de';
+const oils = [...data.oils].sort((a,b)=>a.name[locale].localeCompare(b.name[locale],locale));
+const mainEntity = { '@type': 'ItemList', name: locale === 'de' ? 'Ölelexikon' : 'Oil Library', numberOfItems: oils.length, itemListElement: oils.map((o,i)=>({ '@type':'ListItem', position:i+1, name:o.name[locale], url:new URL('#oil-'+o.id,new URL(Astro.url.pathname,Astro.site)).href })) };
 ---
-
-<PageLayout title="Ätherische Öle verstehen | Wissen & sichere Anwendung | Kyle Oils" description="Grundlagen, sichere Anwendung, Öl-Lexikon, Routinen und Produktauswahl zu ätherischen Ölen verständlich erklärt.">
-  <KnowledgeLandingTemplate locale="de" title={knowledgeLanding.title.de} description={knowledgeLanding.description.de} worlds={knowledgeWorlds} recommendedStartArticles={recommendedStartArticles} searchArticles={knowledgeArticles} {featuredArticles} startHereCard={{ title: 'Neu mit doTERRA?', description: 'Du musst nicht sofort alles verstehen, jedes Öl kennen oder direkt die perfekte Routine haben.', href: '/de/startbereich/', label: 'Startpfad ansehen' }} />
-</PageLayout>
+<PageLayout lang="de" title="Ätherische Öle: Ölelexikon & Grundlagen | Kyle Oils" description="Entdecke 65 ätherische Öle mit botanischen Namen, Duftfamilien und Anwendungshinweisen. Grundlagen, Gesundheitsthemen A–Z und persönliche Orientierung." pageType="CollectionPage" {mainEntity}><SimpleKnowledge locale={locale} /></PageLayout>

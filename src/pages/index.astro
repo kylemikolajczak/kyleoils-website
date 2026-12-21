@@ -2,6 +2,7 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
+    {(import.meta.env.MODE === "offline" || import.meta.env.DEV) && <meta name="robots" content="noindex,nofollow" />}
     <meta name="viewport" content="width=device-width" />
     <meta name="p:domain_verify" content="35e6a82d3fa103d880c6364cbd95ba9e" />
     <meta name="theme-color" content="#a8b8a0" />

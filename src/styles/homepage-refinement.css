@@ -231,7 +231,7 @@
 /* The final green callout remains our single stronger visual moment. */
 .page-shell:has(> .botanical-hero) .cta-section__inner {
   border-radius: 28px;
-  box-shadow: 0 18px 38px rgba(38,61,50,.11);
+  box-shadow:var(--shadow-card);
 }
 
 /* Individual cards fly from either side on first encounter only. */
@@ -332,8 +332,7 @@
   gap: clamp(1.45rem, 3.4vw, 3.2rem);
   padding: clamp(1.8rem, 3.3vw, 2.8rem);
   border-radius: 27px;
-  background: #263d32;
-  box-shadow: 0 18px 38px rgba(38, 61, 50, .12);
+  box-shadow:var(--shadow-card);
 }
 .page-shell:has(> .botanical-hero) > .cta-section .cta-section__inner h2 {
   font-family: Georgia, "Times New Roman", serif;
@@ -341,14 +340,12 @@
   font-weight: 500;
   letter-spacing: -.025em;
   line-height: 1.17;
-  color: #faf7f1;
   margin: 0 0 .86rem;
 }
 .page-shell:has(> .botanical-hero) > .cta-section .cta-section__copy {
   font-size: .94rem;
   line-height: 1.6;
   max-width: 54ch;
-  color: #e6eadf;
 }
 .page-shell:has(> .botanical-hero) > .cta-section .cta-group {
   display: flex;

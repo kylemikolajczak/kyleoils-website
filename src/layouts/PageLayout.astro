@@ -10,13 +10,15 @@ interface Props {
   description?: string;
   lang?: Locale;
   breadcrumbs?: BreadcrumbItem[];
+  pageType?: "WebPage" | "CollectionPage" | "FAQPage";
+  mainEntity?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description, lang = 'de', breadcrumbs } = Astro.props;
+const { title, description, lang = 'de', breadcrumbs, pageType, mainEntity } = Astro.props;
 const essenceStory = getEssenceStory(Astro.url.pathname);
 ---
 
-<BaseLayout title={title} description={description} {lang} {breadcrumbs}>
+<BaseLayout title={title} description={description} {lang} {breadcrumbs} {pageType} {mainEntity}>
   <div class="page-shell"><slot /></div>
   {essenceStory && <EssenceDrop words={essenceStory.words} anchors={essenceStory.anchors} />}
 </BaseLayout>

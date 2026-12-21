@@ -10,7 +10,8 @@ interface Props {
 }
 
 const { locale = 'de', currentPath } = Astro.props;
-const navigation = locale === 'de' ? groupedMainNavigation : groupedEnglishMainNavigation;
+const fullNav = locale === 'de' ? groupedMainNavigation : groupedEnglishMainNavigation;
+const navigation = fullNav;
 const homeHref = locale === 'de' ? '/de/' : '/en/';
 const claim = locale === 'de' ? 'Natürliche Routinen. Persönliche Beratung.' : 'Natural routines. Personal support.';
 const navigationLabel = locale === 'de' ? 'Hauptnavigation' : 'Main navigation';
@@ -49,7 +50,7 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
       </ul>
     </nav>
     <div class="desktop-language"><LanguageSwitcher {locale} {currentPath} /></div>
-    <a class="header-cta" href={consultationHref}>{consultationLabel}</a>
+    {<a class="header-cta" href={consultationHref}>{consultationLabel}</a>}
     <MobileMenu {locale} {currentPath} />
   </div>
 </header>
@@ -79,7 +80,7 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
   .nav-group__menu-item--secondary { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid rgb(216 199 173 / 70%); }
   .nav-group__menu a:hover, .nav-group__menu a:focus-visible { background: var(--color-soft-cream); }
   .nav-group__menu a[aria-current='page'] { color: var(--color-deep-forest); font-weight: var(--font-weight-semibold); }
-  .header-cta { min-height: 48px; align-items: center; padding: 0 var(--space-20); border-radius: var(--radius-button); background: var(--color-deep-forest); color: var(--color-warm-white); font-size: var(--font-size-small); font-weight: var(--font-weight-semibold); text-decoration: none; }
+  .header-cta { min-height: 48px; align-items: center; padding: 0 var(--space-20); border-radius: var(--radius-button); background: var(--color-action-green); color: var(--color-warm-white); font-size: var(--font-size-small); font-weight: var(--font-weight-semibold); text-decoration: none; }
   @media (min-width: 520px) { .brand small { display: block; } }
   @media (min-width: 1180px) { .header-inner { min-height: 88px; } .brand__mark { width: 64px; height: 64px; } .desktop-navigation, .desktop-language, .header-cta { display: flex; } .desktop-language { align-items: center; } }
 
@@ -195,9 +196,9 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
     white-space:nowrap;
     min-height:45px;
     padding:0 clamp(14px,1.55vw,22px);
-    background:#263d32;
+    background:var(--color-action-green);
     color:#faf7f1;
-    border:1px solid #263d32;
+    border:1px solid var(--color-action-green);
     border-radius:12px;
     font-size:12.5px;
     font-weight:700;
@@ -208,7 +209,7 @@ const isCurrentGroup = (items: readonly { href: string }[]) => items.some((item)
   .header-cta:hover,
   .header-cta:focus-visible {
     color:#fffdf7;
-    background:#365b45;
+    background:var(--color-action-hover);
     box-shadow:0 8px 19px rgba(38,61,50,.18);
     transform:translateY(-1px);
   }
